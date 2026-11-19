@@ -1,0 +1,37 @@
+{
+  "status": "PASS_EXPORTED_RECORD_CHECKS",
+  "cv_rows": 24420,
+  "cv_cases": 407,
+  "cv_outputs": 20,
+  "cv_metric_max_abs_error": 0.0,
+  "cv_macro_mean_of_fold_r2": 0.8741505225074357,
+  "cv_macro_mean_of_fold_coverage95": 0.9465105891799661,
+  "cv_macro_mean_of_repeat_pooled_r2": 0.876329855509909,
+  "cv_warning_count": 5,
+  "fixed_warning_count": 0,
+  "propagation_rows": 1052880,
+  "inverse_rows": 52644,
+  "distinct_fixed_cases": 82,
+  "propagation_metric_max_abs_error": 0.0,
+  "observed_zero_noise_edv_exact_reconstruction": true,
+  "inverse_metric_max_abs_error": 0.0,
+  "training_only_prior_and_paired_noise_verified": true,
+  "retained_dense_grid_output_rows": 8080,
+  "retained_dense_grid_inverse_rows": 404,
+  "mixture_cdf_residual_max_400": 9.999834293950016e-11,
+  "mixture_cdf_residual_max_800": 9.99055282946415e-11,
+  "grid_convergence": {
+    "max_predictive_mean_difference": 0.0012139802424826485,
+    "max_predictive_interval_difference_in_train_sd": 6.84923667595179e-06,
+    "coverage_decision_changes": 0,
+    "max_av_mean_difference": 4.1421915975004e-06,
+    "max_av_interval_endpoint_difference": 3.010451189555674e-06,
+    "av_coverage_decision_changes": 0,
+    "density_edge_mode_changes": 0
+  },
+  "command_exit_codes": {
+    "fixed": 0,
+    "cv": 0,
+    "propagation": 0
+  }
+}

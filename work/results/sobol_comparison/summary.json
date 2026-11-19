@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "source": {
+    "article_doi": "10.1371/journal.pcbi.1011257",
+    "supplement": "S12 Figure 1, first panel (LV EDV total effects)",
+    "url": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1011257.s012&type=supplementary",
+    "source_pdf_sha256": "05ec111e91d0397714e278c297e9ecf13088548ff35f73baf46129b0abf1c277",
+    "source_image_sha256": "724c17996d74626caedba0c8f01b5fd60fd19585d8fa60fa5dc59247debb7e9e",
+    "source_image_shape": [
+      2400,
+      3000,
+      3
+    ],
+    "index_type": "total-order Sobol effect",
+    "output": "EDV,lv"
+  },
+  "digitisation": {
+    "matched_parameters": 45,
+    "resolved_bars": 19,
+    "below_raster_resolution": 26,
+    "visible_bar_half_step": 0.0008547008547008547,
+    "unresolved_upper_bound": 0.005128205128205128,
+    "axis_baseline_y": 325.0,
+    "axis_pixels_per_unit": 585.0
+  },
+  "comparison": {
+    "consensus_spearman_rho_all45_censored_tied": 0.44275762981262246,
+    "consensus_spearman_rho_resolved": 0.35874156282408554,
+    "fold_rho_all45_mean": 0.34819072819810276,
+    "fold_rho_all45_sd": 0.09962893236276267,
+    "fold_rho_all45_median": 0.3671015496984321,
+    "fold_rho_all45_min": 0.19741351561538623,
+    "fold_rho_all45_max": 0.5624262175724667,
+    "fold_rho_resolved_mean": 0.3593487698370692,
+    "fold_rho_resolved_sd": 0.14583255456751035,
+    "repeat_means": [
+      {
+        "repeat_seed": 42,
+        "spearman_rho_all45": 0.3161623687372348,
+        "spearman_rho_resolved": 0.37046846824032215,
+        "top8_overlap": 3.2
+      },
+      {
+        "repeat_seed": 43,
+        "spearman_rho_all45": 0.3836720473422405,
+        "spearman_rho_resolved": 0.33640115024251516,
+        "top8_overlap": 3.2
+      },
+      {
+        "repeat_seed": 44,
+        "spearman_rho_all45": 0.3447377685148331,
+        "spearman_rho_resolved": 0.37117669102837025,
+        "top8_overlap": 3.4
+      }
+    ],
+    "topk_overlap": {
+      "4": {
+        "consensus_overlap": 3,
+        "consensus_jaccard": 0.6,
+        "random_set_expected_overlap": 0.35555555555555557,
+        "fold_overlap_mean": 2.2666666666666666,
+        "fold_overlap_min": 2,
+        "fold_overlap_max": 3
+      },
+      "8": {
+        "consensus_overlap": 3,
+        "consensus_jaccard": 0.23076923076923078,
+        "random_set_expected_overlap": 1.4222222222222223,
+        "fold_overlap_mean": 3.2666666666666666,
+        "fold_overlap_min": 2,
+        "fold_overlap_max": 5
+      },
+      "16": {
+        "consensus_overlap": 9,
+        "consensus_jaccard": 0.391304347826087,
+        "random_set_expected_overlap": 5.688888888888889,
+        "fold_overlap_mean": 8.133333333333333,
+        "fold_overlap_min": 7,
+        "fold_overlap_max": 10
+      }
+    },
+    "digitised_total_index_mass": 1.0846153846153848,
+    "consensus_mi_top8_digitised_mass": 0.8427350427350426,
+    "consensus_mi_top8_fraction_of_digitised_mass": 0.7769897557131598
+  },
+  "interpretation": "Descriptive concordance within the shared simulation design. MI is marginal; total-order effects include interactions. The all-45 coefficient treats bars below the S12 raster resolution as a tied zero group."
+}

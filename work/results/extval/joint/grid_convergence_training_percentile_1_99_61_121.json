@@ -1,0 +1,10 @@
+{
+  "prior": "training_percentile_1_99",
+  "coarse_grid": 61,
+  "fine_grid": 121,
+  "aggregate_all_pass": true,
+  "aggregate_failed_rows": 0,
+  "endpoint_all_pass": true,
+  "max_av_mae_abs_difference": 2.6359094290689944e-05,
+  "max_loading_mae_abs_difference": 0.0003985826628564171
+}

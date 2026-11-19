@@ -1,0 +1,16 @@
+[
+  {
+    "mode": "independent",
+    "original_seconds": 0.12497210000098373,
+    "accelerated_seconds": 0.015383900002537606,
+    "speed_ratio": 8.123564244461374,
+    "max_abs_loglikelihood_difference": 2.842170943040401e-14
+  },
+  {
+    "mode": "correlated",
+    "original_seconds": 0.1221900333330268,
+    "accelerated_seconds": 0.04565799999788093,
+    "speed_ratio": 2.676202053061848,
+    "max_abs_loglikelihood_difference": 5.684341886080802e-14
+  }
+]

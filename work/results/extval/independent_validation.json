@@ -1,0 +1,36 @@
+{
+  "forward": {
+    "status": "PASS",
+    "records": 24420,
+    "fold_output_metric_groups": 300,
+    "maximum_metric_difference": 0.0,
+    "v5_full45_isotropic_comparison_rows": 1221,
+    "max_v5_mean_difference_mL": 0.0,
+    "max_v5_sd_difference_mL": 0.0
+  },
+  "joint": {
+    "status": "PASS",
+    "records": 157932,
+    "primary_training_range_grid": 121,
+    "inner_scaler_checks": 5,
+    "residual_correlation_difference": 4.440892098500626e-16,
+    "max_summary_metric_difference": 4.440892098500626e-16,
+    "independent_zero_noise_marginals": 820,
+    "max_marginal_endpoint_difference": 3.552713678800501e-15,
+    "max_marginal_mean_difference": 2.4868995751603507e-14,
+    "fixed_test_cases_identical_to_v5": true,
+    "paired_bootstrap_cases": 82,
+    "paired_bootstrap_replicates": 5000,
+    "bootstrap_scope": "Resample82cases after within-case noise averaging; conditional on fixed training fit, estimated residual correlation, and empirical priors."
+  },
+  "propagation": {
+    "status": "PASS",
+    "output_rows": 1052880,
+    "inverse_rows": 52644,
+    "unique_cases": 82,
+    "all_cases_retained_for_both_priors": true,
+    "independent_mixture_quantile_checks": 32,
+    "max_mixture_quantile_difference": 1.5688783605583012e-11,
+    "fixed_test_cases_identical_to_v5": true
+  }
+}

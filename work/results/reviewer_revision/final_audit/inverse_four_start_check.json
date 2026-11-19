@@ -1,0 +1,14 @@
+{
+  "optimizer_starts": 4,
+  "models": 2,
+  "schedule_rows": 40,
+  "maximum_absolute_changes": {
+    "mae_mean": 2.7005514269262676e-08,
+    "coverage95_mean": 2.220446049250313e-16,
+    "interval_width95_mean": 4.771709189999029e-07,
+    "mode_on_edge_mean": 1.1102230246251565e-16,
+    "noise_sd_mL": 2.2115305320369316e-07
+  },
+  "warnings": 2,
+  "settings": "Same 325/82 split, three added restarts, random_state=0"
+}

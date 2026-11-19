@@ -1,0 +1,11 @@
+{
+  "tag": "v8-data-code",
+  "asset_name": "Cardiac_Reproducibility_v8_Data_Code.zip",
+  "bytes": 242654958,
+  "sha256": "942e530cbd3bc0029bb35aa2c96b2f2fc3bd7eefb92b0c4c58ed1dd79ce8397a",
+  "snapshot_files": 379,
+  "uncompressed_snapshot_bytes": 270674131,
+  "repository": "https://github.com/JZ-2089/IPM",
+  "visibility": "private",
+  "full_release_manifest_sha256": "b29f41551ccbe11d1d6a8f158e4cb084616f4f16891538730407470a7776340f"
+}

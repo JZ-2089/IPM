@@ -1,0 +1,3 @@
+emulator,category,message
+Screened-8 ARD,ConvergenceWarning,The optimal value found for dimension 5 of parameter k1__k2__length_scale is close to the specified upper bound 100000.0. Increasing the bound and calling fit again may find a better value.
+Screened-8 ARD,ConvergenceWarning,The optimal value found for dimension 6 of parameter k1__k2__length_scale is close to the specified upper bound 100000.0. Increasing the bound and calling fit again may find a better value.

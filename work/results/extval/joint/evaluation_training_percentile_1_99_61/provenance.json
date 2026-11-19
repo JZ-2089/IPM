@@ -1,0 +1,15 @@
+{
+  "kind": "joint_inverse_results",
+  "experiment_fingerprint": "eac18ab3c33010520b460abbc9f5ec7ba68661a6ff987a9b3f233679e9ac7123",
+  "fit_fingerprint": "54be1a0d1b6500cea9bbabc6f1520399e1a5f48963594c7fb42bf4f43e20c567",
+  "correlation_sha256": "12f611f1ab7ef33dc7945a9eec80db4989440d135e4fc2a0b340369ffabae771",
+  "noise_sha256": "582c2be8212d30481dfb0ca20f01b8373072d7cdcf0fef1ae1b0474f82816bcd",
+  "query_sha256": "21ebe14796b759b5d4fca76c980b2d9988849d566214b7f2788bdaf913392eae",
+  "known_loading_query_sha256": "104a690a29c58c7c8f2fb6c162318eadfe457cd1f295ca3a5af0dd2922521740",
+  "outputs_sha256": {
+    "case_draw_results.csv": "b8403910fb12f10fd7f0f082747492f721cd3c5e46ab3bf23d9a6d0e4e9442e8",
+    "metrics_by_draw.csv": "6873a2598ee0a031c3fae54524111ff9f478c349d56ebe7b37a4ebbf238769db",
+    "condition_summary.csv": "66e4bbf37bbe85cff9bf7edcba43307b746f6cbee280865542ecfd1f4c420296",
+    "zero_noise_posterior_masses.npz": "ffa15e40a5a52a77c37ed03abef64dfc8f6031f7907dc0a373c6712cd27af8c8"
+  }
+}

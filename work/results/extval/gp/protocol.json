@@ -1,0 +1,44 @@
+{
+  "case_id": "zero-based original CSV row0\u2013406",
+  "fold": "zero-based0\u20134",
+  "repeat": "zero-based0\u20132",
+  "outer_seeds": [
+    42,
+    43,
+    44
+  ],
+  "cv_folds_per_repeat": 5,
+  "output_models": "20 independent scalar GPs",
+  "kernel": "Constant(1,[1e-3,1e3])*Matern(1,[1e-2,1e5],nu2.5)+White(.01,[1e-8,10])",
+  "normalize_y": true,
+  "alpha": 1e-10,
+  "n_restarts_optimizer": 3,
+  "optimizer_random_state": 0,
+  "train_y_sd": "population SD(ddof0), training rows only",
+  "preprocessing": "StandardScaler fit training rows only",
+  "fixed_split_seed": 7,
+  "n_train": 325,
+  "n_test": 82,
+  "source_hashes": {
+    "parameters.csv": "3b3caf645b57a62bf9b21fa6994e9ef75532671e85ac7988901a1f739f376dc3",
+    "outputs.csv": "24027f80f6ff283dab51c332af22e3591031a6101bb135d6a86357c0f78eb3a9"
+  },
+  "noise_seed": 11,
+  "positive_noise_draws": 64,
+  "noise_fractions": [
+    0.0,
+    0.02,
+    0.05,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "grid": 400,
+  "quadrature": "trapezoidal endpoint half weights",
+  "jobs": 2,
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  }
+}

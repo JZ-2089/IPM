@@ -1,0 +1,11 @@
+mode,fold,cases,macro_r2,lv_edv_esv_violation_rate,rv_edv_esv_violation_rate,lv_pressure_order_violation_rate,rv_pressure_order_violation_rate,positive_output_violation_rate
+baseline,0,82,0.8409055458134171,0.0,0.0,0.0,0.0,0.0
+physics,0,82,0.8409055458134171,0.0,0.0,0.0,0.0,0.0
+baseline,1,82,0.8165984019707453,0.0,0.0,0.0,0.0,0.0
+physics,1,82,0.8165984019707453,0.0,0.0,0.0,0.0,0.0
+baseline,2,81,0.823085108611782,0.0,0.0,0.0,0.0,0.0
+physics,2,81,0.823085108611782,0.0,0.0,0.0,0.0,0.0
+baseline,3,81,0.8149872474272672,0.0,0.0,0.0,0.0,0.0
+physics,3,81,0.8149872474272672,0.0,0.0,0.0,0.0,0.0
+baseline,4,81,0.8495393478457365,0.0,0.0,0.0,0.0,0.0
+physics,4,81,0.8495393478457365,0.0,0.0,0.0,0.0,0.0

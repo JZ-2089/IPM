@@ -1,0 +1,62 @@
+[
+  {
+    "stage": "fixed",
+    "command": [
+      "./work\\results\\_runtime\\venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "./work\\results\\extval\\gp\\run_harmonized_gp.py",
+      "--stage",
+      "fixed",
+      "--jobs",
+      "2",
+      "--grid",
+      "400"
+    ],
+    "started_utc": "2026-11-19T00:17:50.504112+00:00",
+    "source_sha256": "502680a809e1515f804d5731847643b784b8d30b66ca0e18bd8ca28fbf9a3fb4",
+    "exit_code": 0,
+    "elapsed_seconds": 45.32823860000644,
+    "completed_utc": "2026-11-19T00:18:35.832354+00:00"
+  },
+  {
+    "stage": "cv",
+    "command": [
+      "./work\\results\\_runtime\\venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "./work\\results\\extval\\gp\\run_harmonized_gp.py",
+      "--stage",
+      "cv",
+      "--jobs",
+      "2",
+      "--grid",
+      "400"
+    ],
+    "started_utc": "2026-11-19T00:18:35.833359+00:00",
+    "source_sha256": "502680a809e1515f804d5731847643b784b8d30b66ca0e18bd8ca28fbf9a3fb4",
+    "exit_code": 0,
+    "elapsed_seconds": 309.4671343999944,
+    "completed_utc": "2026-11-19T00:23:45.303955+00:00"
+  },
+  {
+    "stage": "propagation",
+    "command": [
+      "./work\\results\\_runtime\\venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "./work\\results\\extval\\gp\\run_harmonized_gp.py",
+      "--stage",
+      "propagation",
+      "--jobs",
+      "2",
+      "--grid",
+      "400"
+    ],
+    "started_utc": "2026-11-19T00:23:45.304956+00:00",
+    "source_sha256": "c8cd9d4d649c6a6c9bd85fafa0247124ffcc949ee07e51bd3edd9690ad5155d4",
+    "exit_code": 0,
+    "elapsed_seconds": 270.33955839999544,
+    "completed_utc": "2026-11-19T00:28:15.646493+00:00"
+  }
+]

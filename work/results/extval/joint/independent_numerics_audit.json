@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "nested_fits": 48,
+  "nested_oof_records": 2600,
+  "outer_holdout_ids_disjoint": true,
+  "inner_scaler_recomputed_from_training_only": true,
+  "independent_residual_correlation_max_abs_error": 4.440892098500626e-16,
+  "scipy_logpdf_max_abs_error": 6.217248937900877e-15,
+  "output_unit_loglikelihood_invariance_max_abs_error": 8.215650382226158e-15,
+  "triangular_density_quantile_max_abs_error": 0.0,
+  "common_gp_branch_max_abs_kernel_theta_difference": 0.0
+}

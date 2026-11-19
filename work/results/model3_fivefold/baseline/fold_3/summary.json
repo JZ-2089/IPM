@@ -1,0 +1,19 @@
+{
+  "mode": "baseline",
+  "fold": 3,
+  "best_epoch": 119,
+  "train_rows": 277,
+  "validation_rows": 49,
+  "test_rows": 81,
+  "macro_r2": 0.8149872474272672,
+  "macro_rmse_standardized": 0.3897167697548866,
+  "macro_mae_standardized": 0.3086019530892372,
+  "constraint_metrics": {
+    "lv_edv_esv_violation_rate": 0.0,
+    "rv_edv_esv_violation_rate": 0.0,
+    "lv_pressure_order_violation_rate": 0.0,
+    "rv_pressure_order_violation_rate": 0.0,
+    "positive_output_violation_rate": 0.0,
+    "mean_relative_stroke_volume_mismatch": 0.08333553907427477
+  }
+}

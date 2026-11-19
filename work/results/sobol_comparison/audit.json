@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "source_pdf_sha256": "05ec111e91d0397714e278c297e9ecf13088548ff35f73baf46129b0abf1c277",
+  "source_image_sha256": "724c17996d74626caedba0c8f01b5fd60fd19585d8fa60fa5dc59247debb7e9e",
+  "matched_parameters": 45,
+  "visible_bars": 19,
+  "censored_bars": 26,
+  "axis_tick_centres": [
+    45.0,
+    91.0,
+    208.0,
+    325.0
+  ],
+  "pixels_per_total_effect_unit": 584.9999999999999,
+  "top10_matches_published_figure8_order": true,
+  "independent_consensus_spearman": 0.4427576298126224,
+  "fold_rows": 15,
+  "fold_zero_mi_range": [
+    20,
+    27
+  ],
+  "top4_top8_top16_have_no_mi_boundary_ties": true
+}

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "source_cases": 82,
+  "train_cases": 325,
+  "distinct_events": 3,
+  "conditions": 108,
+  "per_draw_metrics": 6156,
+  "per_case_means": 8856,
+  "reliability_bins": 60,
+  "baseline_rows": 12,
+  "probability_reconstruction_max_abs_error": 2.220446049250313e-15,
+  "sklearn_metric_max_abs_error": 2.220446049250313e-16,
+  "original_posterior_mean_max_abs_error": 1.3322676295501878e-15,
+  "original_per_draw_MAE_max_abs_error": 1.942890293094024e-16,
+  "primary_bootstrap_replicates_verified": 5000,
+  "undefined_precision_draw_rows": 40
+}

@@ -1,0 +1,41 @@
+{
+  "target": "EDV,lv",
+  "repeats": 3,
+  "outer_seeds": [
+    42,
+    43,
+    44
+  ],
+  "inner_seed_formula": "1000 + 5 * repeat + fold",
+  "k_values": [
+    4,
+    8,
+    16,
+    24,
+    32,
+    45
+  ],
+  "gp_restarts": 3,
+  "jobs": 4,
+  "smoke": false,
+  "data": "./work/results/_runtime/data/fourchamber",
+  "python": "3.12.8",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "command": [
+    "./work/results/_runtime/venv/Scripts/python.exe",
+    "work/results/forward_review.py",
+    "--data",
+    "work/results/_runtime/data/fourchamber",
+    "--out",
+    "work/results/extended_forward",
+    "--repeats",
+    "3",
+    "--restarts",
+    "3",
+    "--jobs",
+    "4"
+  ]
+}

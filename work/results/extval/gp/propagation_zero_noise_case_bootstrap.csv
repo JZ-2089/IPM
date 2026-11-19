@@ -1,0 +1,5 @@
+prior,metric,bootstrap_cases,bootstrap_replicates,case_bootstrap_p025,case_bootstrap_p975
+training_percentile,macro19_r2,82,2000,0.834260313394217,0.8786346273376694
+training_percentile,macro19_coverage95,82,2000,0.9338896020539154,0.9634146341463414
+training_range,macro19_r2,82,2000,0.8340862436490744,0.8786333615890934
+training_range,macro19_coverage95,82,2000,0.9358151476251603,0.9640564826700898

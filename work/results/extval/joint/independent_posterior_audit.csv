@@ -1,0 +1,13 @@
+evaluation,case,strategy,max_abs_marginal_statistic_error
+evaluation_training_percentile_1_99_121,357,BiV8 correlation-aware,1.1657341758564144e-14
+evaluation_training_percentile_1_99_121,310,BiV8 correlation-aware,1.7763568394002505e-15
+evaluation_training_percentile_1_99_121,151,BiV8 correlation-aware,1.176836406102666e-14
+evaluation_training_percentile_1_99_61,357,BiV8 correlation-aware,1.609823385706477e-14
+evaluation_training_percentile_1_99_61,310,BiV8 correlation-aware,2.6645352591003757e-15
+evaluation_training_percentile_1_99_61,151,BiV8 correlation-aware,1.509903313490213e-14
+evaluation_training_range_121,357,BiV8 correlation-aware,1.7763568394002505e-15
+evaluation_training_range_121,310,BiV8 correlation-aware,2.6645352591003757e-15
+evaluation_training_range_121,151,BiV8 correlation-aware,3.1086244689504383e-15
+evaluation_training_range_61,357,BiV8 correlation-aware,2.220446049250313e-16
+evaluation_training_range_61,310,BiV8 correlation-aware,1.8318679906315083e-14
+evaluation_training_range_61,151,BiV8 correlation-aware,2.6645352591003757e-15

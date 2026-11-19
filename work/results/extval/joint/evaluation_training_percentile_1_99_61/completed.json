@@ -1,0 +1,14 @@
+{
+  "status": "COMPLETE",
+  "expected_case_draw_rows": 157932,
+  "prior": "training_percentile_1_99",
+  "grid": 61,
+  "av_range": [
+    0.5231494400000001,
+    1.4894956
+  ],
+  "loading_range": [
+    3.0909148,
+    8.914736
+  ]
+}

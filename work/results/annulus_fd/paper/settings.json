@@ -1,0 +1,99 @@
+{
+  "experiment": "Independent reconstruction of the documented synthetic annulus protocol",
+  "grid": [
+    48,
+    48
+  ],
+  "axis_limits": [
+    -1,
+    1
+  ],
+  "spacing": 0.04255319148936165,
+  "valid_count": 972,
+  "interior_count": 732,
+  "boundary_count": 240,
+  "inner_radius": 0.42,
+  "outer_radius": 0.86,
+  "inner_radial_displacement": 0.085,
+  "outer_radial_displacement": 0.01,
+  "radial_ground_truth": "u_r = A*r + B/r; A=(U_OUT*R_OUT-U_IN*R_IN)/(R_OUT^2-R_IN^2); B=U_IN*R_IN-A*R_IN^2",
+  "lame_lambda_truth": 1.0,
+  "lame_mu_truth": 0.6,
+  "lame_lambda_fd": 1.0,
+  "lame_mu_fd": 0.6,
+  "body_force": [
+    0,
+    0
+  ],
+  "plane_strain": true,
+  "boundary_sites_per_circle": 64,
+  "fit_observations": 45,
+  "validation_observations": 15,
+  "component_noise_sd_over_field_rms": 0.1,
+  "truth_field_rms": 0.0420959005840177,
+  "component_noise_sd": 0.00420959005840177,
+  "first_draw_seed": 43150,
+  "draw_seeds": [
+    43150,
+    43151,
+    43152,
+    43153,
+    43154,
+    43155,
+    43156,
+    43157,
+    43158,
+    43159
+  ],
+  "initialization_seeds": [
+    60320,
+    60321,
+    60322
+  ],
+  "tuning_initialization_seed": 71808,
+  "architecture": [
+    2,
+    64,
+    64,
+    2
+  ],
+  "activation": "tanh",
+  "initialization": "PyTorch Linear defaults; same CPU seed per model within each pair",
+  "dtype": "float32 training; float64 evaluation and analytical field",
+  "optimizer": "Adam defaults other than learning rate; full batch",
+  "learning_rate": 0.003,
+  "minimum_learning_rate": 0.0003,
+  "learning_rate_schedule": "cosine",
+  "epochs": 800,
+  "device": "CPU",
+  "data_weight": 1.0,
+  "boundary_weight": 1.0,
+  "regularization_grid": [
+    1e-06,
+    1e-05,
+    0.0001,
+    0.001
+  ],
+  "weight_selection": "lowest vector RMSE on 15 noisy held-out observations at fixed tuning seed, separately for each draw and regularizer; ties choose smallest weight",
+  "units": "dimensionless length, displacement and elastic constants for this synthetic problem",
+  "network_output_scale": 0.085,
+  "TPS_smoothing": 0.0,
+  "TPS_polynomial_degree": 1,
+  "truth_fd_residual_mse": 4.462403785928035e-05,
+  "common_fd_stencil": "centered second derivatives with diagonal mixed derivative; complete 3x3 stencils",
+  "evaluation": "vector RMSE, RMS-relative error and mean squared vector equilibrium residual",
+  "aggregation": "initialization means per observation/noise draw, then mean and sample SD across independent draws",
+  "paired_comparisons": "two-sided 95% t interval for draw-level paired mean differences",
+  "figure_draw": 0,
+  "figure_initialization_seed": 60320,
+  "jobs": 3,
+  "torch_threads_per_worker": 1,
+  "versions": {
+    "python": "3.12.8",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "torch": "2.15.0+cpu"
+  },
+  "wall_seconds": 200.6782056000011
+}

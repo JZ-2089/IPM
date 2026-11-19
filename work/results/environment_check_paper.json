@@ -1,0 +1,30 @@
+{
+  "python": "3.12.8 (tags/v3.12.8:2dc476b, Dec  3 2024, 19:30:04) [MSC v.1942 64 bit (AMD64)]",
+  "executable": "./work/results/_runtime/venv/Scripts/python.exe",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "cpu_count": 24,
+  "memory_gb": 31.793609619140625,
+  "package_root": ".",
+  "data_archive_exists": true,
+  "packages": {
+    "numpy": true,
+    "pandas": true,
+    "scipy": true,
+    "sklearn": true,
+    "matplotlib": true,
+    "torch": true,
+    "joblib": true
+  },
+  "torch_version": "2.15.0+cpu",
+  "cuda_available": false,
+  "cuda_devices": [],
+  "cpu_models": [
+    {
+      "Name": "12th Gen Intel(R) Core(TM) i9-12900KF",
+      "Manufacturer": "GenuineIntel",
+      "NumberOfCores": 16,
+      "NumberOfLogicalProcessors": 24
+    }
+  ]
+}

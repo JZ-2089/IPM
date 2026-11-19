@@ -1,0 +1,125 @@
+{
+  "status": "COMPLETE_SENSITIVITY_AUDIT",
+  "primary_fits_replaced": false,
+  "scope": "Only primary fits that emitted optimizer warnings; sensitivity analysis, not a replacement CV estimate.",
+  "primary_warning_messages": 5,
+  "sensitivity_fits": 5,
+  "results": [
+    {
+      "repeat": 0,
+      "fold": 3,
+      "output": "EDP,lv",
+      "primary_optimizer_starts": 4,
+      "sensitivity_optimizer_starts": 8,
+      "primary_log_marginal_likelihood": -239.25583604982614,
+      "sensitivity_log_marginal_likelihood": -239.25583604982614,
+      "lml_improvement": 0.0,
+      "max_mean_change_physical": 0.0,
+      "max_mean_change_training_sd": 0.0,
+      "max_sd_change_training_sd": 0.0,
+      "primary_rmse": 0.6303163346106284,
+      "sensitivity_rmse": 0.6303163346106284,
+      "coverage_decision_changes": 0,
+      "sensitivity_warnings": 1,
+      "kernel": "5.08**2 * Matern(length_scale=34.8, nu=2.5) + WhiteKernel(noise_level=0.0594)",
+      "sensitivity_theta": [
+        3.250760024260769,
+        3.5494713028256943,
+        -2.8228816960246372
+      ]
+    },
+    {
+      "repeat": 1,
+      "fold": 2,
+      "output": "pMax,lv",
+      "primary_optimizer_starts": 4,
+      "sensitivity_optimizer_starts": 8,
+      "primary_log_marginal_likelihood": -91.80287597317647,
+      "sensitivity_log_marginal_likelihood": -91.80287597317647,
+      "lml_improvement": 0.0,
+      "max_mean_change_physical": 0.0,
+      "max_mean_change_training_sd": 0.0,
+      "max_sd_change_training_sd": 0.0,
+      "primary_rmse": 4.403209112431669,
+      "sensitivity_rmse": 4.403209112431669,
+      "coverage_decision_changes": 0,
+      "sensitivity_warnings": 1,
+      "kernel": "7.73**2 * Matern(length_scale=57.6, nu=2.5) + WhiteKernel(noise_level=0.0199)",
+      "sensitivity_theta": [
+        4.0898350956213,
+        4.054064991885108,
+        -3.9166883805851804
+      ]
+    },
+    {
+      "repeat": 1,
+      "fold": 4,
+      "output": "pMax,lv",
+      "primary_optimizer_starts": 4,
+      "sensitivity_optimizer_starts": 8,
+      "primary_log_marginal_likelihood": -94.26252762380574,
+      "sensitivity_log_marginal_likelihood": -94.26252762380574,
+      "lml_improvement": 0.0,
+      "max_mean_change_physical": 0.0,
+      "max_mean_change_training_sd": 0.0,
+      "max_sd_change_training_sd": 0.0,
+      "primary_rmse": 4.18210358284155,
+      "sensitivity_rmse": 4.18210358284155,
+      "coverage_decision_changes": 0,
+      "sensitivity_warnings": 1,
+      "kernel": "7.05**2 * Matern(length_scale=54.1, nu=2.5) + WhiteKernel(noise_level=0.0199)",
+      "sensitivity_theta": [
+        3.9052334204340906,
+        3.990203405351213,
+        -3.9183469161046136
+      ]
+    },
+    {
+      "repeat": 2,
+      "fold": 2,
+      "output": "EDV,rv",
+      "primary_optimizer_starts": 4,
+      "sensitivity_optimizer_starts": 8,
+      "primary_log_marginal_likelihood": -40.08313430042989,
+      "sensitivity_log_marginal_likelihood": -40.08313430042989,
+      "lml_improvement": 0.0,
+      "max_mean_change_physical": 0.0,
+      "max_mean_change_training_sd": 0.0,
+      "max_sd_change_training_sd": 0.0,
+      "primary_rmse": 2.7742650252504015,
+      "sensitivity_rmse": 2.7742650252504015,
+      "coverage_decision_changes": 0,
+      "sensitivity_warnings": 1,
+      "kernel": "8.91**2 * Matern(length_scale=68.5, nu=2.5) + WhiteKernel(noise_level=0.0139)",
+      "sensitivity_theta": [
+        4.373811444682381,
+        4.227063138055285,
+        -4.275814925359905
+      ]
+    },
+    {
+      "repeat": 1,
+      "fold": 3,
+      "output": "VMax,la",
+      "primary_optimizer_starts": 4,
+      "sensitivity_optimizer_starts": 8,
+      "primary_log_marginal_likelihood": -55.105247601118634,
+      "sensitivity_log_marginal_likelihood": -55.105247601118634,
+      "lml_improvement": 0.0,
+      "max_mean_change_physical": 0.0,
+      "max_mean_change_training_sd": 0.0,
+      "max_sd_change_training_sd": 0.0,
+      "primary_rmse": 2.619853726281789,
+      "sensitivity_rmse": 2.619853726281789,
+      "coverage_decision_changes": 0,
+      "sensitivity_warnings": 1,
+      "kernel": "5.83**2 * Matern(length_scale=49.2, nu=2.5) + WhiteKernel(noise_level=0.0105)",
+      "sensitivity_theta": [
+        3.5253890761430444,
+        3.895105609077388,
+        -4.560473501129777
+      ]
+    }
+  ],
+  "elapsed_seconds": 10.444443400003365
+}

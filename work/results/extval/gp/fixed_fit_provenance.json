@@ -1,0 +1,6 @@
+{
+  "model_bundle_sha256": "a0502c2b6b81d0d3367a47a6159a758fe7cd47706f79a2f2aadca78503bfd301",
+  "fixed_fit_source_sha256": "502680a809e1515f804d5731847643b784b8d30b66ca0e18bd8ca28fbf9a3fb4",
+  "fixed_fit_command_started_utc": null,
+  "adoption_note": "Validated exact fitted training arrays and initial fit configuration against current data."
+}

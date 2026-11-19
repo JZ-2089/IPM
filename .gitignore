@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+work/results/_runtime/
+work/results/reproduction*/
+work/results/repository_validation/
+work/results/extval/joint/evaluation_*/case_draw_results.csv
+work/results/extval/joint/queries_*.npz
+work/results/extval/gp/cv_outputs/
+work/results/extval/gp/propagation_cases/
+work/results/extval/gp/propagation_cache_*/
+work/results/extval/gp/joblib_tmp/

@@ -1,0 +1,102 @@
+[
+  {
+    "stage": "first_record_validator",
+    "command": [
+      "./work\\results\\_runtime\\venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "./work\\results\\extval\\gp\\validate_artifacts.py"
+    ],
+    "exit_code": 1,
+    "reason": "Optional dense-grid diagnostic CSV had not yet been retained; no scientific fit failure."
+  },
+  {
+    "stage": "export_dense_check_records",
+    "command": [
+      "./work\\results\\_runtime\\venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "./work\\results\\extval\\gp\\export_dense_checks.py"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 60.56457019998925,
+    "completed_utc": "2026-11-19T00:33:28.774715+00:00",
+    "model_refits": 0
+  },
+  {
+    "stage": "final_record_validator",
+    "command": [
+      "./work\\results\\_runtime\\venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "./work\\results\\extval\\gp\\validate_artifacts.py"
+    ],
+    "exit_code": 0,
+    "started_utc": "2026-11-19T00:34:31.016385+00:00",
+    "completed_utc": "2026-11-19T00:34:52.505437+00:00",
+    "elapsed_seconds": 21.48832119999861,
+    "source_sha256": "61492ff397e1148dd354189e2666010d43080aa2b4616a606b037aebbfb2be30"
+  },
+  {
+    "stage": "final_record_validator",
+    "command": [
+      "./work\\results\\_runtime\\venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "./work\\results\\extval\\gp\\validate_artifacts.py"
+    ],
+    "exit_code": 0,
+    "started_utc": "2026-11-19T00:35:56.896922+00:00",
+    "completed_utc": "2026-11-19T00:36:20.973075+00:00",
+    "elapsed_seconds": 24.07560330000706,
+    "source_sha256": "21555be677a5c91eea9c6a2cb58207e531323c94a94c40b65eca369bf3ef91ad"
+  },
+  {
+    "stage": "wrapper_logging_smoke_check",
+    "command": [
+      "./work\\results\\_runtime\\venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "./work\\results\\extval\\gp\\run_logged.py",
+      "--help"
+    ],
+    "exit_code": 0,
+    "completed_utc": "2026-11-19T00:37:36.828892+00:00",
+    "elapsed_seconds": 0.11683839999022894,
+    "source_sha256": "372a3ee6ef46c48dbe8ead8cba7aaa965eb647ea29606abcc97b4f17ae7e3fe7",
+    "wrapper_jobs_supported": true,
+    "prior_logs_retained": true,
+    "command_history_deduplicated": true,
+    "model_refits": 0
+  },
+  {
+    "stage": "final_record_validator",
+    "command": [
+      "./work\\results\\_runtime\\venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "./work\\results\\extval\\gp\\validate_artifacts.py"
+    ],
+    "exit_code": 0,
+    "started_utc": "2026-11-19T00:38:00.531058+00:00",
+    "completed_utc": "2026-11-19T00:38:23.874338+00:00",
+    "elapsed_seconds": 23.342502899991814,
+    "source_sha256": "bea62b6ea8bfd1cf59d153c92dda35c29b60c4679f545073fcb1aa18713f4876"
+  },
+  {
+    "stage": "fixed_cache_validation",
+    "command": [
+      "./work\\results\\_runtime\\venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "./work\\results\\extval\\gp\\check_cache.py"
+    ],
+    "exit_code": 0,
+    "started_utc": "2026-11-19T00:39:26.174711+00:00",
+    "completed_utc": "2026-11-19T00:39:26.300225+00:00",
+    "elapsed_seconds": 0.12506590000703,
+    "model_refits": 0,
+    "model_bundle_sha256": "a0502c2b6b81d0d3367a47a6159a758fe7cd47706f79a2f2aadca78503bfd301",
+    "source_sha256": "4218fd27f304ac54e562b256acb2088a20b55ea41b59d31632d08721b3708111"
+  }
+]

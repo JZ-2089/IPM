@@ -1,0 +1,28 @@
+{
+  "zenodo_record": "7405335",
+  "dataset_doi": "10.5281/zenodo.7405335",
+  "dataset_root": "./work/results/_runtime/data",
+  "pair_reports": [
+    {
+      "module": "fourchamber",
+      "parameters_path": "./work/results/_runtime/data/fourchamber/parameters.csv",
+      "outputs_path": "./work/results/_runtime/data/fourchamber/outputs.csv",
+      "n_samples_parameters": 407,
+      "n_samples_outputs": 407,
+      "n_parameter_columns": 45,
+      "n_output_columns": 20,
+      "aligned_rows": true,
+      "duplicate_parameter_columns": [],
+      "duplicate_output_columns": [],
+      "missing_parameter_values": 0,
+      "missing_output_values": 0,
+      "non_numeric_parameter_columns": [],
+      "non_numeric_output_columns": [],
+      "constant_parameter_columns": [],
+      "constant_output_columns": [],
+      "infinite_parameter_values": 0,
+      "infinite_output_values": 0,
+      "status": "ok"
+    }
+  ]
+}

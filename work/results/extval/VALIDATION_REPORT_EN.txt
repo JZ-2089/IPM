@@ -1,0 +1,51 @@
+CORRECTED CARDIAC EXTENSIONS: VALIDATION REPORT
+Date:19 November2026. Status:PASS_CORRECTED_VALIDATION.
+The v5 manuscript, responses and supplement were not edited. All665 protected files remain byte-identical, including140 archived results files.
+
+1. CORRECTIONS AND COMMON EVALUATION
+Verified407 paired simulations,45 input parameters,20 outputs; no missing, infinite or non-numeric entries. Row alignment follows the paired archive CSV order. The data do not provide separate simulation identifiers beyond source row order.
+The forward bank comprises20 independent isotropic Matérn5/2 scalar GPs, with training-only scaling and normalization, initial optimization plus3 restarts, and the v5 kernel bounds. It is not a coregionalized GP. Three shuffled five-fold partitions use seeds42,43,44. All24,420 OOF predictions and300 fitted kernels are retained. No new MI selection was performed; the existing v5 ARD/MI sweep remains the Table9 dimensionality comparison.
+Both inverse extensions use exactly the same325/82 split as v5(seed7). All82 holdouts are retained. Noise levels are0,2,5,10,25,50% of training-output SD; positive levels use64 paired draws per case. Repeated observations do not increase the independent sample count. Joint and propagation noise tensors have different shapes and constitute separate streams despite sharing seed11; only within-branch strategy comparisons are paired. Legacy-to-corrected differences also include changes in optimization, quadrature and replication; they do not isolate the causal effect of one code correction.
+Joint priors use training ranges primarily and training1st–99th percentiles in sensitivity checks. Propagation follows the v5 primary training1st–99th percentile prior and adds training-range sensitivity. The prior choice is reported, not silently combined.
+
+2. FORWARD-CV AND OPTIMIZATION
+The full45-input isotropic EDV model gives RMSE 3.802450±0.226400mL across15 folds, with95% coverage 95.087%. This agrees with the corresponding v5 branch. The20-output mean of output-specific fold R² values is 0.874151.
+Five L-BFGS abnormal-termination messages were captured. All five affected fits were checked with8 optimizer starts; the final likelihoods, means and predictive SDs were unchanged. The prespecified4-start primary estimates were retained. Warning text remains in gp/cv_warnings.csv and optimizer_sensitivity_warnings.csv. All fitted hyperparameters are in gp/cv_hyperparameters.csv, gp/fixed_split_hyperparameters.csv, joint/gp_fits.csv and domain/stress_gp_kernels.csv.
+
+3. JOINT a_v AND LOADING INVERSION
+The corrected covariance is Sigma=D_GP R D_GP+diag(sigma_observation²). Independent observation noise does not add off-diagonal covariance. R is a shrinkage correlation of standardized fully nested training-only OOF residuals. It is an empirical likelihood approximation, not a GP cross-output covariance learned jointly.
+Actual marginal densities are integrated over nuisance axes. Equal-tail quantiles invert piecewise-linear density integrals; modes maximize marginal density. Unit conversion, tied-coordinate ordering, independent-noise covariance, uniform/triangular density quantiles and independent SciPy likelihood checks pass.
+Primary fine grid:121×121; known-loading1D grid801. Six strategies,82 cases,321 noise/draw conditions give157,932 case records per prior/grid. Grid reports preserve coarse and fine comparisons, including any failed coarse criterion.
+At5% observation noise, values average64 draws over the same82 cases:
+              strategy  av_mae_mean  av_coverage95_mean  av_mean_width95_mean  loading_mae_mean  loading_coverage95_mean  loading_mean_width95_mean
+     EDV known loading     0.181962            0.936738              0.824083               NaN                      NaN                        NaN
+ EDV uncertain loading     0.219694            0.943598              0.913655          0.594212                 0.956745                   2.848079
+       LV4 independent     0.198750            0.902439              0.761705          0.633044                 0.861852                   2.400395
+ LV4 correlation-aware     0.192869            0.943216              0.764147          0.612900                 0.953697                   2.792181
+      BiV8 independent     0.119771            0.886052              0.488347          0.471711                 0.812309                   1.618088
+BiV8 correlation-aware     0.116421            0.924352              0.516846          0.434776                 0.936166                   2.116369
+BiV8 correlation-aware reduces a_v MAE by47.01% and interval width by43.43% relative to EDV with uncertain loading. The5000 paired CASE bootstrap interval for MAE reduction is[35.02%,57.08%]. These bootstrap intervals condition on the trained surrogate, residual correlation and empirical prior.
+Its empirical a_v coverage is92.44% and loading coverage is93.62%. These are observed coverage rates; nominal95% calibration is not established exactly. The old single-noise-draw coverage claims must not be copied into the new report. Forty-three other simulator inputs remain known.
+
+4. CONDITIONAL POSTERIOR PROPAGATION
+Priors depend only on training parameters; perturbing held-out parameter values leaves them unchanged. The law of total expectation/variance and direct Gaussian-mixture CDF roots determine predictions and95% intervals. The maximum CDF residual is bounded by1e-10. The observed EDV component is conditioned on its own observation and excluded from the19-output predictive aggregate; at zero measurement noise it reconstructs that observation exactly.
+Primary percentile-prior zero-noise macro19 R²=0.861371, empirical coverage=94.929%. Paired2000-case bootstrap intervals are in gp/propagation_zero_noise_case_bootstrap.csv. Across400→800 parameter-grid checks, maximum output interval-endpoint change/training SD=6.84924e-06, maximum a_v endpoint change=3.01045e-06; output coverage flags changed0 times and a_v flags changed0 times. Zero noise covers all82 cases; positive-noise grid checks cover8 prespecified cases×3 draws at each level.
+All1,052,880 output records and52,644 inverse records are saved. No mixed-unit pooled R² is used. Forty-four other inputs are known; cross-output GP residual covariance, uncertain loading, clinical model discrepancy and new anatomies are not incorporated into this propagation experiment.
+
+5. DOMAIN MONITORING AND DESIGN STRESS
+Each fold's training data define input standardization, nearest-neighbor distances,80th/95th percentile support thresholds and output normalization. The1221 repeat-case records represent407 unique simulations. Correlations are descriptive by repeat/fold; pooled p-values treating1221 observations as independent are not reported.
+ seed                               y  spearman_rho_descriptive
+   42 mean_abs_error_over_train_sd_20                  0.119275
+   42   mean_width95_over_train_sd_20                  0.750811
+   43 mean_abs_error_over_train_sd_20                  0.109911
+   43   mean_width95_over_train_sd_20                  0.731051
+   44 mean_abs_error_over_train_sd_20                  0.143648
+   44   mean_width95_over_train_sd_20                  0.712450
+The two stress scenarios each use325 training and82 test rows. A common output scale uses259 rows in BOTH training sets. The radial design test has only16 cases in common with the random test, so this is a comparison of cohorts, not a paired causal intervention. Mean normalized RMSE increases10.421%; dimensionless interval width increases9.606%. Per-output physical widths remain available. These distances describe empirical simulation-design support; they do not establish clinical OOD detection or governance effectiveness.
+
+6. CANONICAL NEURAL/SPATIAL EVIDENCE AND PLACEMENT
+The canonical v5 Model3 and10-draw annulus records were independently recomputed without retraining. All8140 Model3 scalar predictions match exactly between baseline and penalty-trained models; recorded physical penalties are always zero. The implemented inequalities are non-binding and yield no penalty gradient, explaining the negative result. Model3 remains a tabular surrogate. The old single-draw FD benchmark is excluded; the current10-draw×3-initialization synthetic annulus evidence remains the spatial reference.
+The corrected joint, propagation and support-monitoring analyses can be assessed as supplementary evidence for conditional identifiability, uncertainty accounting and simulation-data quality. They do not establish a time-series/image-conditioned hybrid, clinical benefit, a spatial cardiac PDE PINN, or a prospective data-governance intervention. Manuscript placement remains the next stage.
+
+AUDIT TRAIL
+Protocol:PROTOCOL.txt. Independent checks:independent_validation.json, gp/record_validation.json, joint/independent_audit.json, joint/independent_numerics_audit.json, domain/verification.json. Environments:environment_full.json and component environment files. Commands/exits:ROOT_TOOL_COMMANDS.json, runner_commands.jsonl, gp/commands.json, gp/additional_commands.json, joint/executed_commands.jsonl, domain/command_exits.jsonl. Some read-only file-location probes preceded file creation. One report-only command selected system Python and failed for missing matplotlib; its exit1 is retained and the project-environment rerun succeeded. The first GP record-validator attempt found an absent optional800-grid diagnostic export; that export was generated from existing fits and the validator passed. Scientific fitting and final numerical verification commands completed successfully. The joint reference run started before its cache-provenance guard was added; its launch-time source digest was not captured. The explicitly recorded one-time migration identifies the final reviewed source and later portability/cache/CLI changes without inventing an original launch digest. Subsequent reuse enforces fingerprints, and exported numerical records have independent checks. MI ranks retained in ../extended_forward/mi_ranks_by_fold.csv; no MI was applied to this full45-input extension.

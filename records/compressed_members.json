@@ -1,0 +1,34 @@
+[
+  {
+    "path": "work/results/extval/joint/evaluation_training_percentile_1_99_121/case_draw_results.csv.gz",
+    "expanded_path": "work/results/extval/joint/evaluation_training_percentile_1_99_121/case_draw_results.csv",
+    "expanded_bytes": 43339964,
+    "expanded_sha256": "125e1b0d20b05e14f715ed2f30885f6b166747b926f26114485f6806be2f8139",
+    "compressed_bytes": 12102280,
+    "compressed_sha256": "e7eb75cf08fcf12ec1d929d92a4528083467c659efe5dce4e7bcd66e51630c09"
+  },
+  {
+    "path": "work/results/extval/joint/evaluation_training_percentile_1_99_61/case_draw_results.csv.gz",
+    "expanded_path": "work/results/extval/joint/evaluation_training_percentile_1_99_61/case_draw_results.csv",
+    "expanded_bytes": 43208831,
+    "expanded_sha256": "b8403910fb12f10fd7f0f082747492f721cd3c5e46ab3bf23d9a6d0e4e9442e8",
+    "compressed_bytes": 11964138,
+    "compressed_sha256": "26536b51ddbb75bb0b41ef62e38dfdf8af1d67ee159fcef5f627515526be8617"
+  },
+  {
+    "path": "work/results/extval/joint/evaluation_training_range_121/case_draw_results.csv.gz",
+    "expanded_path": "work/results/extval/joint/evaluation_training_range_121/case_draw_results.csv",
+    "expanded_bytes": 41383764,
+    "expanded_sha256": "36c315918959f1d2d7b09099b91f0b4565e4a174424857abb71dd7dcd61647fa",
+    "compressed_bytes": 12029927,
+    "compressed_sha256": "eac3e0cbacf4a15be6f2b6602eb90fafebb30cbecc2a22753ebcdce8f4810830"
+  },
+  {
+    "path": "work/results/extval/joint/evaluation_training_range_61/case_draw_results.csv.gz",
+    "expanded_path": "work/results/extval/joint/evaluation_training_range_61/case_draw_results.csv",
+    "expanded_bytes": 41155271,
+    "expanded_sha256": "92055d99adc2f80f24f1ad09124b569d7e3fd54e2d8d5cc3c399a53803303308",
+    "compressed_bytes": 11896333,
+    "compressed_sha256": "a0c6f43b77df479523f723b9e1a181fcc7b30fa9cb45a643df89bf4d135df72c"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "lv_edv": "EDV,lv",
+  "lv_esv": "ESV,lv",
+  "lv_edp": "EDP,lv",
+  "lv_peak_pressure": "pMax,lv",
+  "rv_edv": "EDV,rv",
+  "rv_esv": "ESV,rv",
+  "rv_edp": "EDP,rv",
+  "rv_peak_pressure": "pMax,rv",
+  "positive_outputs": [
+    "EDP,lv",
+    "EDP,rv",
+    "EDV,la",
+    "EDV,lv",
+    "EDV,ra",
+    "EDV,rv",
+    "ESV,la",
+    "ESV,lv",
+    "ESV,ra",
+    "ESV,rv",
+    "pMax,La",
+    "pMax,lv",
+    "pMax,ra",
+    "pMax,rv"
+  ]
+}

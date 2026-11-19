@@ -1,0 +1,72 @@
+Corrected extension validation protocol, 19 November 2026
+
+Scope
+Correct and validate the supplied extensions before manuscript integration.
+The current v5 manuscript, reviewer response, supplement, imported packages,
+archived results/, and current canonical Model 3 / annulus records are protected.
+No manuscript editing, Funding statement, or CRediT statement in this stage.
+
+Shared statistical model
+Twenty independent scalar Gaussian processes when all outputs are requested.
+Full45 inputs; StandardScaler fitted on each training subset only.
+Constant(1,[1e-3,1e3])*Matern(length_scale=1,[1e-2,1e5],nu=2.5)
+plus WhiteKernel(.01,[1e-8,10]); normalize_y=True; alpha=1e-10.
+Initial optimization plus three random restarts; fit seed0; threads1 per process.
+This validation extends the isotropic Matérn5/2 branch of v5. It does not replace
+the existing ARD/MI feature-count comparison. No new MI screening is performed.
+
+Forward evaluation
+Three shuffled five-fold partitions, seeds42,43,44. Save24420 OOF scalar
+predictions and all300 fitted kernels, warnings, splits, and per-output metrics.
+Source case IDs are zero-based CSV rows, not patient IDs.
+
+Inverse evaluation
+Fixed seed7 325-training /82-test split, shared across joint/propagation.
+Noise seed11; 0,2,5,10,25,50% of relevant training-output population SD.
+One zero-noise replicate and64 paired draws per positive level. Repeated draws
+do not create new independent cases. Other inputs are known simulator inputs;
+results are conditional synthetic identifiability tests, not clinical validation.
+Priors are computed solely from the325 training parameters. Keep all82 cases,
+including truths outside a percentile prior. Primary prior follows each source
+experiment (joint: training range; propagation: training1st–99th percentile),
+with the other prior supplied as sensitivity. Report the distinction explicitly.
+
+Joint likelihood
+Use Sigma = D_GP R D_GP + diag(noise_sd^2), not D_total R D_total.
+R is an empirical residual-correlation approximation estimated with standardized
+fully nested training-only OOF residuals and Ledoit–Wolf shrinkage; it is not a
+jointly trained multi-output GP covariance. Use actual marginal mass on unique
+coordinates for equal-tail intervals and marginal modes. Use quadrature cell
+weights. Prespecify grid convergence tolerances before execution.
+
+Propagation
+Use total expectation/variance, and numerical quantiles of each univariate
+Gaussian mixture with explicit CDF residual/convergence checks. Condition the
+observed EDV component on its own noisy observation; at zero noise this is a
+point mass at the observation and cannot be scored as independent prediction.
+Report the
+19 unobserved outputs as primary; report conditioning EDV separately.
+Average per-output scores; do not pool incompatible physical units into one R2.
+
+Domain monitoring
+Fold training sets alone define standardization and nearest-neighbor thresholds.
+Report per-repeat and per-fold records;1221 repeated case evaluations are407
+unique simulator cases. Distances are empirical design-support diagnostics.
+For boundary stress comparison use82 test cases /325 train in each scenario.
+Per-output physical widths and dimensionless errors/widths are both retained.
+Use a common reference output SD from the intersection of the two training sets
+for comparing the stress scenarios; neither test cohort defines this scale.
+No mixed-unit raw-width average or pooled p-value.
+
+Spatial and neural scope
+The canonical v5 annulus benchmark remains the spatial reference (10 observation
+draws x3 initializations). Imported old FD results are not substituted or rerun.
+Current Model 3 is a tabular surrogate; its non-binding-penalty negative result
+is retained. No new neural architecture or time-series/image claim is introduced.
+
+Validation
+Dataset shape/finiteness/paired-source identity; protected-file SHA256 checks;
+unit-rescaling invariance; independent observation-noise covariance check;
+marginal order/tie invariance; grid/CDF convergence; saved-metric recomputation;
+all command exit codes, fitted kernels, warnings and convergence messages.
+Final status must distinguish a code correction from adequate empirical support.

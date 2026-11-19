@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "model_fits_run": 0,
+  "manifest": {
+    "files": 374,
+    "all_sha256_match": true
+  },
+  "dataset": {
+    "samples": 407,
+    "inputs": 45,
+    "outputs": 20,
+    "finite_numeric_cells": true,
+    "row_alignment": "Released paired CSV order; no biological identifier column is supplied."
+  },
+  "forward": {
+    "outer_folds": 15,
+    "mi_records": 675,
+    "twenty_output_predictions": 24420,
+    "maximum_recomputed_metric_error": 0.0
+  },
+  "model3": {
+    "scalar_predictions_compared": 8140,
+    "unique_cases": 407,
+    "baseline_physics_identical": true,
+    "maximum_physics_loss": 0.0,
+    "all_implemented_constraint_violation_rates": 0.0
+  },
+  "annulus": {
+    "independent_observation_draws": 10,
+    "initializations_per_neural_variant": 3,
+    "evaluated_fields": 120
+  },
+  "original_inverse_unique_cases": 82,
+  "joint": [
+    {
+      "evaluation": "evaluation_training_percentile_1_99_121",
+      "case_draw_strategy_rows": 157932,
+      "cases": 82
+    },
+    {
+      "evaluation": "evaluation_training_percentile_1_99_61",
+      "case_draw_strategy_rows": 157932,
+      "cases": 82
+    },
+    {
+      "evaluation": "evaluation_training_range_121",
+      "case_draw_strategy_rows": 157932,
+      "cases": 82
+    },
+    {
+      "evaluation": "evaluation_training_range_61",
+      "case_draw_strategy_rows": 157932,
+      "cases": 82
+    }
+  ],
+  "propagation": {
+    "output_case_draw_rows": 1052880,
+    "inverse_case_draw_rows": 52644,
+    "cases": 82,
+    "conditioning_output": "EDV,lv; excluded from primary macro19 result"
+  },
+  "elapsed_seconds": 2.5649209000112023
+}

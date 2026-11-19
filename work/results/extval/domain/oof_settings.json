@@ -1,0 +1,17 @@
+{
+  "status": "COMPLETE",
+  "oof_path_relative_to_results": "extval\\gp\\oof_predictions.csv",
+  "oof_sha256": "a5324ed41b9e595da2415949960cefe77d46099795cdb97c3e702ba7c02de8d1",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "folds_per_repeat": 5,
+  "unique_source_cases": 407,
+  "repeat_case_records": 1221,
+  "repeat_case_output_records": 24420,
+  "support_definition": "Per-fold training standardized Euclidean NN distance; thresholds train self-excluded NN80th/95th percentiles.",
+  "normalization": "Each heldout physical error/width divided by that fold's population training output SD before aggregation.",
+  "statistical_interpretation": "All correlations descriptive by repeat/fold. No pooled1221-case p-values or independent-case confidence intervals. Across-repeat SD is partition variation only."
+}

@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE",
+  "output_models": 20,
+  "fitted_gps": 300,
+  "optimizer_starts_per_fit": 4,
+  "rows": 24420,
+  "distinct_cases": 407,
+  "folds": 15,
+  "jobs": 2,
+  "elapsed_seconds": 304.57559310000215,
+  "warning_count": 5
+}

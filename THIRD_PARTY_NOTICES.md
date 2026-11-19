@@ -1,0 +1,8 @@
+# Third-party notices
+
+1. **Four-Chamber training archive and extracted CSVs.** Copyright their original creators, Strocchi et al. (2022), DOI [10.5281/zenodo.7405335](https://doi.org/10.5281/zenodo.7405335). The version-specific Zenodo metadata declares [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The archive and its CSVs are unchanged; derived analysis records and path-only metadata edits are identified separately.
+2. **Published sensitivity figures and supplementary PDF.** Strocchi et al. (2023), *Cell to whole organ global sensitivity analysis on a four-chamber heart electromechanics model using Gaussian processes emulators*, *PLOS Computational Biology* 19(6):e1011257, DOI [10.1371/journal.pcbi.1011257](https://doi.org/10.1371/journal.pcbi.1011257). The publisher's article copyright statement specifies a Creative Commons Attribution licence. Source files appear under `work/results/sobol_comparison/` and are used for the reported raster digitisation.
+3. **Original study software.** The source paper links [MarinaStrocchi/Strocchi_etal_2023_GSA](https://github.com/MarinaStrocchi/Strocchi_etal_2023_GSA). That software and its `gpytGPE`/`Historia` dependencies are not vendored in this deposit. Their availability does not grant a licence to unrelated analysis code.
+4. **Scientific libraries.** NumPy, pandas, SciPy, scikit-learn, matplotlib, joblib, threadpoolctl and PyTorch are dependencies, not bundled source. Their respective distribution licences apply when installed. The recorded package versions appear in `requirements-recorded.txt` and the environment records.
+
+These attributions concern source materials only. They do not imply endorsement of this secondary analysis by the original dataset authors.

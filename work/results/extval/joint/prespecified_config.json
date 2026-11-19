@@ -1,0 +1,46 @@
+{
+  "split_seed": 7,
+  "n_train": 325,
+  "n_test": 82,
+  "noise_seed": 11,
+  "nonzero_noise_draws": 64,
+  "noise_fracs_training_population_sd": [
+    0.0,
+    0.02,
+    0.05,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "outer_optimizer_starts": 4,
+  "inner_optimizer_starts": 4,
+  "optimizer_random_state": 0,
+  "inner_folds": 5,
+  "inner_seed": 207,
+  "kernel": "Constant(1,[1e-3,1e3])*Matern(nu=2.5,length_scale=1,[1e-2,1e5])+White(.01,[1e-8,10])",
+  "alpha": 1e-10,
+  "normalize_y": true,
+  "known_other_inputs": 43,
+  "priors": [
+    "training_range",
+    "training_percentile_1_99"
+  ],
+  "joint_grids": [
+    61,
+    121
+  ],
+  "known_loading_grid": 801,
+  "correlation": "LedoitWolf on centered, sample-SD-standardized fully nested training-only OOF residuals",
+  "covariance": "D_GP R D_GP + diagonal(independent observation variance)",
+  "quadrature": "Uniform continuous priors; tensor trapezoid weights, half weight at endpoints",
+  "intervals": "Marginal densities integrated on unique axes; equal-tail quantiles solve piecewise-linear-density segment integrals",
+  "modes": "Marginal density maxima after nuisance integration, not coordinates of joint MAP",
+  "convergence_tolerances": {
+    "mean_av_MAE_abs": 0.002,
+    "mean_interval_width_fraction_prior_width": 0.01,
+    "zero_noise_coverage_abs": 0.012195121951219513,
+    "positive_noise_mean_coverage_abs": 0.01,
+    "max_case_quantile_difference": "one fine-grid step; recorded separately from aggregate criteria"
+  },
+  "uncertainty_summary": "Noise-draw percentiles over the same82cases; draws are not independent cases"
+}

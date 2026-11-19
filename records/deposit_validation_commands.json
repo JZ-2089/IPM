@@ -1,0 +1,62 @@
+[
+  {
+    "command": [
+      "python",
+      "-B",
+      "scripts/verify_repository.py",
+      "--full"
+    ],
+    "exit_code": 0,
+    "model_fits_run": 0
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "scripts/prepare_repository.py",
+      "--materialize-records"
+    ],
+    "exit_code": 0,
+    "model_fits_run": 0
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "scripts/reproduce.py",
+      "--jobs",
+      "2"
+    ],
+    "exit_code": 0,
+    "model_fits_run": 0
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "scripts/prepare_repository.py",
+      "--help"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "scripts/verify_repository.py",
+      "--help"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "python",
+      "-B",
+      "work/results/extval/independent_review.py"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 7.7349927999894135,
+    "published_historical_records_restored_byte_for_byte": true,
+    "model_fits_run": 0
+  }
+]

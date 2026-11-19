@@ -1,0 +1,12 @@
+[
+  {
+    "path": "fourchamber_reproducibility_v4.zip",
+    "bytes": 16114318,
+    "sha256": "47dc02211e7300f5209dc02f57d693cb9fea20fd309290294a497e1c7952d816"
+  },
+  {
+    "path": "Cardiac_Corrected_Extension_Validation.zip",
+    "bytes": 226697344,
+    "sha256": "788dbdb458f6a4f0f9692f5ced3365d8890f4df152b6ee9d45b46c9013ed0124"
+  }
+]

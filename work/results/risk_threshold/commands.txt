@@ -1,0 +1,65 @@
+# Threshold analysis command audit
+
+All commands ran from the project root. Source files were read without changes. All new outputs and caches were directed into work/results/risk_threshold/.
+
+1. Read reviewer_inverse/run_inverse_robustness.py, inverse_robustness_metadata.json, the case CSV header and INVERSE_REVIEWER_RESULTS.md. Exit codes 0.
+2. Read scripts/exp_revision_realdata.py's make_gp function and created work/results/risk_threshold/. Exit code 0.
+3. Executed the analysis initially using the following PowerShell invocation. Exit code 0. The initial log is preserved as initial_run.log. Its warnings were due to empty finite-sample quantiles for undefined baseline precision.
+
+$riskOutput = Join-Path (Get-Location) 'work\results\risk_threshold'
+New-Item -ItemType Directory -Force -Path (Join-Path $riskOutput '.runtime\matplotlib'),(Join-Path $riskOutput '.runtime\tmp') | Out-Null
+$env:MPLCONFIGDIR = Join-Path $riskOutput '.runtime\matplotlib'
+$env:TEMP = Join-Path $riskOutput '.runtime\tmp'
+$env:TMP = $env:TEMP
+$env:OMP_NUM_THREADS = '1'
+$env:MKL_NUM_THREADS = '1'
+$env:OPENBLAS_NUM_THREADS = '1'
+$env:PYTHONIOENCODING = 'utf-8'
+.\work\results\_runtime\venv\Scripts\python.exe -B work/results/risk_threshold/run_threshold_analysis.py 2>&1 | Tee-Object -FilePath work/results/risk_threshold/run.log
+$analysisExitCode = $LASTEXITCODE
+"[exit code] $analysisExitCode" | Tee-Object -FilePath work/results/risk_threshold/run.log -Append
+exit $analysisExitCode
+
+4. Changed empty-quantile handling to preserve NaN without warnings. Copied run.log to initial_run.log and repeated the same analysis command. Exit code 0 with no warnings in run.log.
+
+5. Executed the separate saved-output audit. Exit code 0.
+
+$riskOutput = Join-Path (Get-Location) 'work\results\risk_threshold'
+$env:MPLCONFIGDIR = Join-Path $riskOutput '.runtime\matplotlib'
+$env:TEMP = Join-Path $riskOutput '.runtime\tmp'
+$env:TMP = $env:TEMP
+$env:PYTHONIOENCODING = 'utf-8'
+.\work\results\_runtime\venv\Scripts\python.exe -B work/results/risk_threshold/audit_threshold_analysis.py 2>&1 | Tee-Object -FilePath work/results/risk_threshold/audit.log
+$auditExitCode = $LASTEXITCODE
+"[exit code] $auditExitCode" | Tee-Object -FilePath work/results/risk_threshold/audit.log -Append
+exit $auditExitCode
+
+6. Read summary, primary metrics, baselines, reliability, grid-resolution and paired-bootstrap CSVs using the experiment Python and pandas. Exit code 0.
+7. Regenerated only the figure with an explicit synthetic-event title and wrote the report. Exit code 0.
+
+$riskOutput = Join-Path (Get-Location) 'work\results\risk_threshold'
+$env:MPLCONFIGDIR = Join-Path $riskOutput '.runtime\matplotlib'
+$env:TEMP = Join-Path $riskOutput '.runtime\tmp'
+$env:TMP = $env:TEMP
+$env:PYTHONIOENCODING = 'utf-8'
+@'
+from pathlib import Path
+import sys
+import json
+import numpy as np
+import pandas as pd
+sys.path.insert(0, str(Path("work/results/risk_threshold").resolve()))
+from run_threshold_analysis import figure
+out=Path("work/results/risk_threshold")
+with np.load(out/"posterior_probabilities.npz") as arrays:
+    figure(pd.read_csv(out/"condition_summary.csv").to_dict("records"), arrays,
+           pd.read_csv(out/"reliability_zero_noise.csv").to_dict("records"), out)
+print("Regenerated shared figure with synthetic event and prior in title.")
+'@ | .\work\results\_runtime\venv\Scripts\python.exe -B -
+if ($LASTEXITCODE -ne 0) {exit $LASTEXITCODE}
+.\work\results\_runtime\venv\Scripts\python.exe -B work/results/risk_threshold/report_threshold_analysis.py 2>&1 | Tee-Object -FilePath work/results/risk_threshold/report.log
+$reportExitCode = $LASTEXITCODE
+"[exit code] $reportExitCode" | Tee-Object -FilePath work/results/risk_threshold/report.log -Append
+exit $reportExitCode
+
+Code edits were made with apply_patch within work/results/risk_threshold/. The main script was amended after the training-free calculations to add the figure title. Its final figure was regenerated from the saved probabilities. No source-model fits or inverse source files were changed.

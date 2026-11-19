@@ -1,0 +1,14 @@
+{
+  "status": "COMPLETE",
+  "expected_case_draw_rows": 157932,
+  "prior": "training_range",
+  "grid": 61,
+  "av_range": [
+    0.500607,
+    1.49978
+  ],
+  "loading_range": [
+    3.01083,
+    8.99935
+  ]
+}

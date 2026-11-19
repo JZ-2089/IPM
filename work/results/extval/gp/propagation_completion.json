@@ -1,0 +1,36 @@
+{
+  "status": "COMPLETE",
+  "grid_points": 400,
+  "prior_primary": "training_percentile",
+  "prior_sensitivity": "training_range",
+  "noise_fractions": [
+    0.0,
+    0.02,
+    0.05,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "positive_noise_draws": 64,
+  "noise_seed": 11,
+  "distinct_cases": 82,
+  "outputs": 20,
+  "unobserved_primary_outputs": 19,
+  "rows": 1052880,
+  "inverse_rows": 52644,
+  "elapsed_seconds": 265.8442180999991,
+  "parameter_quadrature": "trapezoidal half-weight endpoints; uniform prior density",
+  "parameter_intervals": "exact integration and inversion of piecewise-linear nodal posterior density",
+  "parameter_mode": "argmax nodal density after removing trapezoidal quadrature factors",
+  "output_intervals": "direct Gaussian-mixture CDF inversion; interpolation + safeguarded Newton; CDF residual <=1e-10",
+  "observed_edv": "Gaussian-conditioned observation reconstruction, excluded from predictive aggregates",
+  "positive_noise_summary": "5th\u201395th draw percentiles over the same82cases; descriptive noise variation",
+  "bootstrap": "2000 paired case resamples at zero noise; all19outputs resampled jointly",
+  "other_inputs": "44 remaining simulator parameters fixed at known test values",
+  "uncertainty_exclusions": [
+    "cross-output GP error covariance",
+    "other input uncertainty",
+    "clinical model discrepancy",
+    "anatomical variation"
+  ]
+}

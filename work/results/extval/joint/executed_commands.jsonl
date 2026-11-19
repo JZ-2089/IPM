@@ -1,0 +1,5 @@
+{"argv": ["work/results/extval/joint/corrected_joint.py", "--stage", "tests"], "stage": "tests", "start_unix": 1795047426.1735044, "exit_code": 0, "elapsed_seconds": 0.0068100999924354255}
+{"argv": ["work/results/extval/joint/corrected_joint.py", "--stage", "tests"], "stage": "tests", "start_unix": 1795048723.514397, "exit_code": 0, "elapsed_seconds": 0.005844100000103936}
+{"argv": ["work/results/extval/joint/corrected_joint.py", "--stage", "all"], "stage": "all", "start_unix": 1795047448.7839234, "exit_code": 0, "elapsed_seconds": 1468.8323230999958}
+{"argv": ["./work\\results\\extval\\joint\\corrected_joint.py", "--stage", "convergence", "--coarse-grid", "61", "--fine-grid", "121"], "stage": "convergence", "start_unix": 1795048942.5091386, "exit_code": 0, "elapsed_seconds": 1.5184733000060078}
+{"argv": ["./work\\results\\extval\\joint\\corrected_joint.py", "--stage", "all"], "stage": "all", "start_unix": 1795048970.5487087, "exit_code": 0, "elapsed_seconds": 2.96786059999431}

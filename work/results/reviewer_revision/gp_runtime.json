@@ -1,0 +1,43 @@
+{
+  "model": "Full 45-input isotropic Matérn-5/2 + white noise, paper hyperparameter settings",
+  "split": "First outer fold of shuffled five-fold CV, seed 42",
+  "train_rows": 325,
+  "batch_rows": 82,
+  "fit_seconds": 0.4119103000011819,
+  "predict_single_ms_median": 0.2642255000046134,
+  "predict_82_ms_median": 1.1774184999922,
+  "predict_single_ms_group_means": [
+    0.2377965000050608,
+    0.2555124999889813,
+    0.26128150000658934,
+    0.27437849999842,
+    0.2676245000111521,
+    0.30365500000698376,
+    0.32275550000122166,
+    0.25537449999319506,
+    0.2671695000026375,
+    0.23722300000372343
+  ],
+  "predict_82_ms_group_means": [
+    1.1781889999838313,
+    1.080757999989146,
+    1.2505289999899105,
+    1.1952300000120886,
+    1.1233809999976074,
+    1.2125899999955436,
+    1.1721359999864944,
+    1.310622000019066,
+    1.1766480000005686,
+    1.151038999996672
+  ],
+  "prediction_scope": "Input standardization plus predictive mean and SD; model already fitted; file I/O excluded",
+  "repeat_group_count": 10,
+  "calls_per_single_group": 200,
+  "calls_per_batch_group": 100,
+  "blas_threads": 1,
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.8",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1"
+}

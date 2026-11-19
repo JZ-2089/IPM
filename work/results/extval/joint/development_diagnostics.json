@@ -1,0 +1,17 @@
+{
+  "scope": "Read-only development diagnostics with nonzero exits; numerical experiment commands are recorded separately in executed_commands.jsonl and maintenance_commands.jsonl.",
+  "diagnostics": [
+    {
+      "command": "Get-Content work/results/extval/joint/prespecified_config.json; Get-Content work/results/extval/joint/environment.json; Get-Content work/results/extval/joint/grid_convergence_training_range_61_to_121.json",
+      "exit_code": 1,
+      "reason": "The convergence filename used an extra '_to_' component. The actual filename was grid_convergence_training_range_61_121.json.",
+      "effect_on_outputs": "None; read-only lookup. The two preceding existing JSON files were displayed successfully."
+    },
+    {
+      "command_purpose": "Search corrected_joint.py for fit-cache implementation using an over-escaped combined rg expression",
+      "exit_code": 1,
+      "reason": "No matches from the over-escaped expression. A corrected simple rg search exited 0.",
+      "effect_on_outputs": "None; read-only text search."
+    }
+  ]
+}

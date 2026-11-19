@@ -1,0 +1,631 @@
+unit,rep,fold,A,B,comparison,RMSE_difference
+r0f0,0,0,GP-ARD [k=4],GP-iso [k=4],kernel at fixed k,-0.34531967834229427
+r0f1,0,1,GP-ARD [k=4],GP-iso [k=4],kernel at fixed k,0.2529913571252109
+r0f2,0,2,GP-ARD [k=4],GP-iso [k=4],kernel at fixed k,-0.014486207335324686
+r0f3,0,3,GP-ARD [k=4],GP-iso [k=4],kernel at fixed k,-0.17926975884136276
+r0f4,0,4,GP-ARD [k=4],GP-iso [k=4],kernel at fixed k,-0.008696847532942087
+r1f0,1,0,GP-ARD [k=4],GP-iso [k=4],kernel at fixed k,0.1075476313279573
+r1f1,1,1,GP-ARD [k=4],GP-iso [k=4],kernel at fixed k,0.2428964089268426
+r1f2,1,2,GP-ARD [k=4],GP-iso [k=4],kernel at fixed k,-0.1403607354677483
+r1f3,1,3,GP-ARD [k=4],GP-iso [k=4],kernel at fixed k,-0.11876678798751428
+r1f4,1,4,GP-ARD [k=4],GP-iso [k=4],kernel at fixed k,0.11809580927250707
+r2f0,2,0,GP-ARD [k=4],GP-iso [k=4],kernel at fixed k,-0.05913774579788722
+r2f1,2,1,GP-ARD [k=4],GP-iso [k=4],kernel at fixed k,-0.16733733658782413
+r2f2,2,2,GP-ARD [k=4],GP-iso [k=4],kernel at fixed k,-0.0009615562088791663
+r2f3,2,3,GP-ARD [k=4],GP-iso [k=4],kernel at fixed k,-0.020305602647265886
+r2f4,2,4,GP-ARD [k=4],GP-iso [k=4],kernel at fixed k,-0.1934959003348391
+r0f0,0,0,GP-iso [k=4],GP-iso [k=45],screening at fixed kernel,5.4235158734461955
+r0f1,0,1,GP-iso [k=4],GP-iso [k=45],screening at fixed kernel,7.675079710860855
+r0f2,0,2,GP-iso [k=4],GP-iso [k=45],screening at fixed kernel,3.2515750736820275
+r0f3,0,3,GP-iso [k=4],GP-iso [k=45],screening at fixed kernel,5.899570185843455
+r0f4,0,4,GP-iso [k=4],GP-iso [k=45],screening at fixed kernel,5.1035194242963655
+r1f0,1,0,GP-iso [k=4],GP-iso [k=45],screening at fixed kernel,5.3034769963110655
+r1f1,1,1,GP-iso [k=4],GP-iso [k=45],screening at fixed kernel,5.817480000316894
+r1f2,1,2,GP-iso [k=4],GP-iso [k=45],screening at fixed kernel,6.420527092595864
+r1f3,1,3,GP-iso [k=4],GP-iso [k=45],screening at fixed kernel,5.989218447428544
+r1f4,1,4,GP-iso [k=4],GP-iso [k=45],screening at fixed kernel,4.328245467114013
+r2f0,2,0,GP-iso [k=4],GP-iso [k=45],screening at fixed kernel,4.881490515742907
+r2f1,2,1,GP-iso [k=4],GP-iso [k=45],screening at fixed kernel,6.76418105256159
+r2f2,2,2,GP-iso [k=4],GP-iso [k=45],screening at fixed kernel,3.822618616812985
+r2f3,2,3,GP-iso [k=4],GP-iso [k=45],screening at fixed kernel,5.70649580232562
+r2f4,2,4,GP-iso [k=4],GP-iso [k=45],screening at fixed kernel,3.573084979121586
+r0f0,0,0,GP-ARD [k=4],GP-ARD [k=45],screening at fixed kernel,6.039978260122215
+r0f1,0,1,GP-ARD [k=4],GP-ARD [k=45],screening at fixed kernel,8.794117106280583
+r0f2,0,2,GP-ARD [k=4],GP-ARD [k=45],screening at fixed kernel,4.374214817812973
+r0f3,0,3,GP-ARD [k=4],GP-ARD [k=45],screening at fixed kernel,3.3284920715208752
+r0f4,0,4,GP-ARD [k=4],GP-ARD [k=45],screening at fixed kernel,6.44161662748839
+r1f0,1,0,GP-ARD [k=4],GP-ARD [k=45],screening at fixed kernel,6.149571806559202
+r1f1,1,1,GP-ARD [k=4],GP-ARD [k=45],screening at fixed kernel,7.295867089059483
+r1f2,1,2,GP-ARD [k=4],GP-ARD [k=45],screening at fixed kernel,7.978335524387324
+r1f3,1,3,GP-ARD [k=4],GP-ARD [k=45],screening at fixed kernel,6.756609331426752
+r1f4,1,4,GP-ARD [k=4],GP-ARD [k=45],screening at fixed kernel,5.161881549364015
+r2f0,2,0,GP-ARD [k=4],GP-ARD [k=45],screening at fixed kernel,5.7957576630781835
+r2f1,2,1,GP-ARD [k=4],GP-ARD [k=45],screening at fixed kernel,8.121351336624894
+r2f2,2,2,GP-ARD [k=4],GP-ARD [k=45],screening at fixed kernel,5.192372193676122
+r2f3,2,3,GP-ARD [k=4],GP-ARD [k=45],screening at fixed kernel,6.9426905209367415
+r2f4,2,4,GP-ARD [k=4],GP-ARD [k=45],screening at fixed kernel,3.9927731525419445
+r0f0,0,0,GP-ARD [k=8],GP-iso [k=8],kernel at fixed k,-0.30986076010699026
+r0f1,0,1,GP-ARD [k=8],GP-iso [k=8],kernel at fixed k,-0.1710261037679981
+r0f2,0,2,GP-ARD [k=8],GP-iso [k=8],kernel at fixed k,-0.10335278499461875
+r0f3,0,3,GP-ARD [k=8],GP-iso [k=8],kernel at fixed k,0.03397065183037107
+r0f4,0,4,GP-ARD [k=8],GP-iso [k=8],kernel at fixed k,-0.2911672807683052
+r1f0,1,0,GP-ARD [k=8],GP-iso [k=8],kernel at fixed k,0.25966903499050353
+r1f1,1,1,GP-ARD [k=8],GP-iso [k=8],kernel at fixed k,0.3740744881002396
+r1f2,1,2,GP-ARD [k=8],GP-iso [k=8],kernel at fixed k,-0.18690781099468445
+r1f3,1,3,GP-ARD [k=8],GP-iso [k=8],kernel at fixed k,-0.30334239626924386
+r1f4,1,4,GP-ARD [k=8],GP-iso [k=8],kernel at fixed k,-0.08019078254106482
+r2f0,2,0,GP-ARD [k=8],GP-iso [k=8],kernel at fixed k,-0.09167099158648284
+r2f1,2,1,GP-ARD [k=8],GP-iso [k=8],kernel at fixed k,0.06912559145624986
+r2f2,2,2,GP-ARD [k=8],GP-iso [k=8],kernel at fixed k,-0.13368786971224633
+r2f3,2,3,GP-ARD [k=8],GP-iso [k=8],kernel at fixed k,-0.018520543028016867
+r2f4,2,4,GP-ARD [k=8],GP-iso [k=8],kernel at fixed k,-0.220870773962889
+r0f0,0,0,GP-iso [k=8],GP-iso [k=45],screening at fixed kernel,3.9696600970413867
+r0f1,0,1,GP-iso [k=8],GP-iso [k=45],screening at fixed kernel,4.257974885260207
+r0f2,0,2,GP-iso [k=8],GP-iso [k=45],screening at fixed kernel,3.2593614551221934
+r0f3,0,3,GP-iso [k=8],GP-iso [k=45],screening at fixed kernel,2.88800524960762
+r0f4,0,4,GP-iso [k=8],GP-iso [k=45],screening at fixed kernel,3.405679424365233
+r1f0,1,0,GP-iso [k=8],GP-iso [k=45],screening at fixed kernel,3.044839212246667
+r1f1,1,1,GP-iso [k=8],GP-iso [k=45],screening at fixed kernel,5.686394721461805
+r1f2,1,2,GP-iso [k=8],GP-iso [k=45],screening at fixed kernel,6.393926667366995
+r1f3,1,3,GP-iso [k=8],GP-iso [k=45],screening at fixed kernel,3.6816263374577334
+r1f4,1,4,GP-iso [k=8],GP-iso [k=45],screening at fixed kernel,2.8658703632807443
+r2f0,2,0,GP-iso [k=8],GP-iso [k=45],screening at fixed kernel,1.4922533310607093
+r2f1,2,1,GP-iso [k=8],GP-iso [k=45],screening at fixed kernel,3.6331752438182114
+r2f2,2,2,GP-iso [k=8],GP-iso [k=45],screening at fixed kernel,3.9547527665948126
+r2f3,2,3,GP-iso [k=8],GP-iso [k=45],screening at fixed kernel,4.012564112414038
+r2f4,2,4,GP-iso [k=8],GP-iso [k=45],screening at fixed kernel,3.7139967699820984
+r0f0,0,0,GP-ARD [k=8],GP-ARD [k=45],screening at fixed kernel,4.62158140195271
+r0f1,0,1,GP-ARD [k=8],GP-ARD [k=45],screening at fixed kernel,4.952994819786726
+r0f2,0,2,GP-ARD [k=8],GP-ARD [k=45],screening at fixed kernel,4.293134621593845
+r0f3,0,3,GP-ARD [k=8],GP-ARD [k=45],screening at fixed kernel,0.5301675459567736
+r0f4,0,4,GP-ARD [k=8],GP-ARD [k=45],screening at fixed kernel,4.461306194321894
+r1f0,1,0,GP-ARD [k=8],GP-ARD [k=45],screening at fixed kernel,4.04305542615735
+r1f1,1,1,GP-ARD [k=8],GP-ARD [k=45],screening at fixed kernel,7.295959889377791
+r1f2,1,2,GP-ARD [k=8],GP-ARD [k=45],screening at fixed kernel,7.905188023631519
+r1f3,1,3,GP-ARD [k=8],GP-ARD [k=45],screening at fixed kernel,4.2644416131742116
+r1f4,1,4,GP-ARD [k=8],GP-ARD [k=45],screening at fixed kernel,3.5012198537171737
+r2f0,2,0,GP-ARD [k=8],GP-ARD [k=45],screening at fixed kernel,2.37398723260739
+r2f1,2,1,GP-ARD [k=8],GP-ARD [k=45],screening at fixed kernel,5.22680845592559
+r2f2,2,2,GP-ARD [k=8],GP-ARD [k=45],screening at fixed kernel,5.191780029954582
+r2f3,2,3,GP-ARD [k=8],GP-ARD [k=45],screening at fixed kernel,5.250543890644408
+r2f4,2,4,GP-ARD [k=8],GP-ARD [k=45],screening at fixed kernel,4.106310069774407
+r0f0,0,0,GP-ARD [k=16],GP-iso [k=16],kernel at fixed k,-0.8339417518877461
+r0f1,0,1,GP-ARD [k=16],GP-iso [k=16],kernel at fixed k,-0.0346120179138838
+r0f2,0,2,GP-ARD [k=16],GP-iso [k=16],kernel at fixed k,0.10029415839930689
+r0f3,0,3,GP-ARD [k=16],GP-iso [k=16],kernel at fixed k,-0.4299064211080168
+r0f4,0,4,GP-ARD [k=16],GP-iso [k=16],kernel at fixed k,-0.2628433037840239
+r1f0,1,0,GP-ARD [k=16],GP-iso [k=16],kernel at fixed k,-0.35540857625089384
+r1f1,1,1,GP-ARD [k=16],GP-iso [k=16],kernel at fixed k,-0.2655841616321073
+r1f2,1,2,GP-ARD [k=16],GP-iso [k=16],kernel at fixed k,-0.18729694057513147
+r1f3,1,3,GP-ARD [k=16],GP-iso [k=16],kernel at fixed k,-0.13517364618534167
+r1f4,1,4,GP-ARD [k=16],GP-iso [k=16],kernel at fixed k,-0.34086976274137015
+r2f0,2,0,GP-ARD [k=16],GP-iso [k=16],kernel at fixed k,-0.4907021496616393
+r2f1,2,1,GP-ARD [k=16],GP-iso [k=16],kernel at fixed k,0.2613849606352163
+r2f2,2,2,GP-ARD [k=16],GP-iso [k=16],kernel at fixed k,-0.34033672375123114
+r2f3,2,3,GP-ARD [k=16],GP-iso [k=16],kernel at fixed k,0.06117150437829988
+r2f4,2,4,GP-ARD [k=16],GP-iso [k=16],kernel at fixed k,-0.253349084884384
+r0f0,0,0,GP-iso [k=16],GP-iso [k=45],screening at fixed kernel,2.6744746986779058
+r0f1,0,1,GP-iso [k=16],GP-iso [k=45],screening at fixed kernel,4.21625844409731
+r0f2,0,2,GP-iso [k=16],GP-iso [k=45],screening at fixed kernel,1.5889347361772979
+r0f3,0,3,GP-iso [k=16],GP-iso [k=45],screening at fixed kernel,1.8402157524524632
+r0f4,0,4,GP-iso [k=16],GP-iso [k=45],screening at fixed kernel,3.528516939209722
+r1f0,1,0,GP-iso [k=16],GP-iso [k=45],screening at fixed kernel,1.9212062979212474
+r1f1,1,1,GP-iso [k=16],GP-iso [k=45],screening at fixed kernel,3.046502173612036
+r1f2,1,2,GP-iso [k=16],GP-iso [k=45],screening at fixed kernel,3.693974079877645
+r1f3,1,3,GP-iso [k=16],GP-iso [k=45],screening at fixed kernel,3.675187372769784
+r1f4,1,4,GP-iso [k=16],GP-iso [k=45],screening at fixed kernel,2.8238680402294225
+r2f0,2,0,GP-iso [k=16],GP-iso [k=45],screening at fixed kernel,1.292205521610649
+r2f1,2,1,GP-iso [k=16],GP-iso [k=45],screening at fixed kernel,2.9949951020882777
+r2f2,2,2,GP-iso [k=16],GP-iso [k=45],screening at fixed kernel,4.442202264416833
+r2f3,2,3,GP-iso [k=16],GP-iso [k=45],screening at fixed kernel,3.947111660647557
+r2f4,2,4,GP-iso [k=16],GP-iso [k=45],screening at fixed kernel,2.913347086774017
+r0f0,0,0,GP-ARD [k=16],GP-ARD [k=45],screening at fixed kernel,2.802315011808473
+r0f1,0,1,GP-ARD [k=16],GP-ARD [k=45],screening at fixed kernel,5.047692464477944
+r0f2,0,2,GP-ARD [k=16],GP-ARD [k=45],screening at fixed kernel,2.8263548460428756
+r0f3,0,3,GP-ARD [k=16],GP-ARD [k=45],screening at fixed kernel,-0.9814990241367711
+r0f4,0,4,GP-ARD [k=16],GP-ARD [k=45],screening at fixed kernel,4.612467686150666
+r1f0,1,0,GP-ARD [k=16],GP-ARD [k=45],screening at fixed kernel,2.304344900590533
+r1f1,1,1,GP-ARD [k=16],GP-ARD [k=45],screening at fixed kernel,4.016408691795675
+r1f2,1,2,GP-ARD [k=16],GP-ARD [k=45],screening at fixed kernel,5.204846306561722
+r1f3,1,3,GP-ARD [k=16],GP-ARD [k=45],screening at fixed kernel,4.426171398570164
+r1f4,1,4,GP-ARD [k=16],GP-ARD [k=45],screening at fixed kernel,3.1985385504655466
+r2f0,2,0,GP-ARD [k=16],GP-ARD [k=45],screening at fixed kernel,1.774908265082173
+r2f1,2,1,GP-ARD [k=16],GP-ARD [k=45],screening at fixed kernel,4.7808876833746226
+r2f2,2,2,GP-ARD [k=16],GP-ARD [k=45],screening at fixed kernel,5.472580673737618
+r2f3,2,3,GP-ARD [k=16],GP-ARD [k=45],screening at fixed kernel,5.264783486284244
+r2f4,2,4,GP-ARD [k=16],GP-ARD [k=45],screening at fixed kernel,3.2731820756448307
+r0f0,0,0,GP-ARD [k=24],GP-iso [k=24],kernel at fixed k,-0.5309682683909793
+r0f1,0,1,GP-ARD [k=24],GP-iso [k=24],kernel at fixed k,0.19807338804345598
+r0f2,0,2,GP-ARD [k=24],GP-iso [k=24],kernel at fixed k,-0.12754192493326943
+r0f3,0,3,GP-ARD [k=24],GP-iso [k=24],kernel at fixed k,-0.5092917599620455
+r0f4,0,4,GP-ARD [k=24],GP-iso [k=24],kernel at fixed k,0.20472232773680954
+r1f0,1,0,GP-ARD [k=24],GP-iso [k=24],kernel at fixed k,-0.36547337380582867
+r1f1,1,1,GP-ARD [k=24],GP-iso [k=24],kernel at fixed k,-1.1122614197854404
+r1f2,1,2,GP-ARD [k=24],GP-iso [k=24],kernel at fixed k,-0.49779662249221346
+r1f3,1,3,GP-ARD [k=24],GP-iso [k=24],kernel at fixed k,-0.42638871247039933
+r1f4,1,4,GP-ARD [k=24],GP-iso [k=24],kernel at fixed k,-0.2546409450226301
+r2f0,2,0,GP-ARD [k=24],GP-iso [k=24],kernel at fixed k,-0.5020640964899146
+r2f1,2,1,GP-ARD [k=24],GP-iso [k=24],kernel at fixed k,-0.9020856812742641
+r2f2,2,2,GP-ARD [k=24],GP-iso [k=24],kernel at fixed k,-0.5527013237964864
+r2f3,2,3,GP-ARD [k=24],GP-iso [k=24],kernel at fixed k,-0.6365189773936057
+r2f4,2,4,GP-ARD [k=24],GP-iso [k=24],kernel at fixed k,-0.13834116714663036
+r0f0,0,0,GP-iso [k=24],GP-iso [k=45],screening at fixed kernel,1.0524627038032808
+r0f1,0,1,GP-iso [k=24],GP-iso [k=45],screening at fixed kernel,2.7080067846889784
+r0f2,0,2,GP-iso [k=24],GP-iso [k=45],screening at fixed kernel,0.779345775249281
+r0f3,0,3,GP-iso [k=24],GP-iso [k=45],screening at fixed kernel,1.9492426108862078
+r0f4,0,4,GP-iso [k=24],GP-iso [k=45],screening at fixed kernel,2.7693114281492512
+r1f0,1,0,GP-iso [k=24],GP-iso [k=45],screening at fixed kernel,1.8535099858325337
+r1f1,1,1,GP-iso [k=24],GP-iso [k=45],screening at fixed kernel,1.8485757064094512
+r1f2,1,2,GP-iso [k=24],GP-iso [k=45],screening at fixed kernel,0.9196948371570022
+r1f3,1,3,GP-iso [k=24],GP-iso [k=45],screening at fixed kernel,0.8891281314464008
+r1f4,1,4,GP-iso [k=24],GP-iso [k=45],screening at fixed kernel,2.686111285296862
+r2f0,2,0,GP-iso [k=24],GP-iso [k=45],screening at fixed kernel,1.0351208092830708
+r2f1,2,1,GP-iso [k=24],GP-iso [k=45],screening at fixed kernel,2.3814242764089997
+r2f2,2,2,GP-iso [k=24],GP-iso [k=45],screening at fixed kernel,2.227131001914554
+r2f3,2,3,GP-iso [k=24],GP-iso [k=45],screening at fixed kernel,1.8496397929023272
+r2f4,2,4,GP-iso [k=24],GP-iso [k=45],screening at fixed kernel,3.127794548368831
+r0f0,0,0,GP-ARD [k=24],GP-ARD [k=45],screening at fixed kernel,1.4832765004306148
+r0f1,0,1,GP-ARD [k=24],GP-ARD [k=45],screening at fixed kernel,3.772126211026951
+r0f2,0,2,GP-ARD [k=24],GP-ARD [k=45],screening at fixed kernel,1.7889298017822823
+r0f3,0,3,GP-ARD [k=24],GP-ARD [k=45],screening at fixed kernel,-0.9518575045570552
+r0f4,0,4,GP-ARD [k=24],GP-ARD [k=45],screening at fixed kernel,4.320827806611028
+r1f0,1,0,GP-ARD [k=24],GP-ARD [k=45],screening at fixed kernel,2.2265837909468846
+r1f1,1,1,GP-ARD [k=24],GP-ARD [k=45],screening at fixed kernel,1.9718049664397577
+r1f2,1,2,GP-ARD [k=24],GP-ARD [k=45],screening at fixed kernel,2.1200673819239966
+r1f3,1,3,GP-ARD [k=24],GP-ARD [k=45],screening at fixed kernel,1.348897090961723
+r1f4,1,4,GP-ARD [k=24],GP-ARD [k=45],screening at fixed kernel,3.147010613251726
+r2f0,2,0,GP-ARD [k=24],GP-ARD [k=45],screening at fixed kernel,1.5064616059263196
+r2f1,2,1,GP-ARD [k=24],GP-ARD [k=45],screening at fixed kernel,3.003846215785864
+r2f2,2,2,GP-ARD [k=24],GP-ARD [k=45],screening at fixed kernel,3.0451448111900836
+r2f3,2,3,GP-ARD [k=24],GP-ARD [k=45],screening at fixed kernel,2.4696211367671084
+r2f4,2,4,GP-ARD [k=24],GP-ARD [k=45],screening at fixed kernel,3.602637454977398
+r0f0,0,0,GP-ARD [k=32],GP-iso [k=32],kernel at fixed k,-0.41692305567285803
+r0f1,0,1,GP-ARD [k=32],GP-iso [k=32],kernel at fixed k,-0.8789528460214098
+r0f2,0,2,GP-ARD [k=32],GP-iso [k=32],kernel at fixed k,-0.18604095404678755
+r0f3,0,3,GP-ARD [k=32],GP-iso [k=32],kernel at fixed k,-0.46830133800527607
+r0f4,0,4,GP-ARD [k=32],GP-iso [k=32],kernel at fixed k,-0.7891482152339995
+r1f0,1,0,GP-ARD [k=32],GP-iso [k=32],kernel at fixed k,-0.42521813898340444
+r1f1,1,1,GP-ARD [k=32],GP-iso [k=32],kernel at fixed k,-1.0066518568303313
+r1f2,1,2,GP-ARD [k=32],GP-iso [k=32],kernel at fixed k,-0.5467686768060123
+r1f3,1,3,GP-ARD [k=32],GP-iso [k=32],kernel at fixed k,-0.34509231198164514
+r1f4,1,4,GP-ARD [k=32],GP-iso [k=32],kernel at fixed k,-0.26246873460097
+r2f0,2,0,GP-ARD [k=32],GP-iso [k=32],kernel at fixed k,-0.5160958219334617
+r2f1,2,1,GP-ARD [k=32],GP-iso [k=32],kernel at fixed k,-0.48991082101540506
+r2f2,2,2,GP-ARD [k=32],GP-iso [k=32],kernel at fixed k,-1.1294313582065634
+r2f3,2,3,GP-ARD [k=32],GP-iso [k=32],kernel at fixed k,-0.5726549904879423
+r2f4,2,4,GP-ARD [k=32],GP-iso [k=32],kernel at fixed k,-0.24108277058673622
+r0f0,0,0,GP-iso [k=32],GP-iso [k=45],screening at fixed kernel,0.8487061647491805
+r0f1,0,1,GP-iso [k=32],GP-iso [k=45],screening at fixed kernel,0.9368136012237964
+r0f2,0,2,GP-iso [k=32],GP-iso [k=45],screening at fixed kernel,0.35101713635274034
+r0f3,0,3,GP-iso [k=32],GP-iso [k=45],screening at fixed kernel,0.5124540447504562
+r0f4,0,4,GP-iso [k=32],GP-iso [k=45],screening at fixed kernel,0.51967131573159
+r1f0,1,0,GP-iso [k=32],GP-iso [k=45],screening at fixed kernel,0.31802085208503517
+r1f1,1,1,GP-iso [k=32],GP-iso [k=45],screening at fixed kernel,0.7087365460438848
+r1f2,1,2,GP-iso [k=32],GP-iso [k=45],screening at fixed kernel,0.431763305846129
+r1f3,1,3,GP-iso [k=32],GP-iso [k=45],screening at fixed kernel,0.6379140581642764
+r1f4,1,4,GP-iso [k=32],GP-iso [k=45],screening at fixed kernel,0.43316475328073745
+r2f0,2,0,GP-iso [k=32],GP-iso [k=45],screening at fixed kernel,0.46304126734271644
+r2f1,2,1,GP-iso [k=32],GP-iso [k=45],screening at fixed kernel,0.5763717840635447
+r2f2,2,2,GP-iso [k=32],GP-iso [k=45],screening at fixed kernel,0.8019841162557775
+r2f3,2,3,GP-iso [k=32],GP-iso [k=45],screening at fixed kernel,0.8316372544796438
+r2f4,2,4,GP-iso [k=32],GP-iso [k=45],screening at fixed kernel,0.5464454268646239
+r0f0,0,0,GP-ARD [k=32],GP-ARD [k=45],screening at fixed kernel,1.3935651740946358
+r0f1,0,1,GP-ARD [k=32],GP-ARD [k=45],screening at fixed kernel,0.9239067934969034
+r0f2,0,2,GP-ARD [k=32],GP-ARD [k=45],screening at fixed kernel,1.3021021337722236
+r0f3,0,3,GP-ARD [k=32],GP-ARD [k=45],screening at fixed kernel,-2.3476556487360374
+r0f4,0,4,GP-ARD [k=32],GP-ARD [k=45],screening at fixed kernel,1.0773171512225574
+r1f0,1,0,GP-ARD [k=32],GP-ARD [k=45],screening at fixed kernel,0.6313498920218104
+r1f1,1,1,GP-ARD [k=32],GP-ARD [k=45],screening at fixed kernel,0.9375753690293003
+r1f2,1,2,GP-ARD [k=32],GP-ARD [k=45],screening at fixed kernel,1.5831637962993246
+r1f3,1,3,GP-ARD [k=32],GP-ARD [k=45],screening at fixed kernel,1.1789794181683528
+r1f4,1,4,GP-ARD [k=32],GP-ARD [k=45],screening at fixed kernel,0.8862362916572617
+r2f0,2,0,GP-ARD [k=32],GP-ARD [k=45],screening at fixed kernel,0.9203503385424181
+r2f1,2,1,GP-ARD [k=32],GP-ARD [k=45],screening at fixed kernel,1.6109685836992682
+r2f2,2,2,GP-ARD [k=32],GP-ARD [k=45],screening at fixed kernel,1.0432678911212303
+r2f3,2,3,GP-ARD [k=32],GP-ARD [k=45],screening at fixed kernel,1.5154825852500884
+r2f4,2,4,GP-ARD [k=32],GP-ARD [k=45],screening at fixed kernel,0.9185467300330852
+r0f0,0,0,GP-ARD [k=45],GP-iso [k=45],kernel at fixed k,-0.9617820650183133
+r0f1,0,1,GP-ARD [k=45],GP-iso [k=45],kernel at fixed k,-0.8660460382945168
+r0f2,0,2,GP-ARD [k=45],GP-iso [k=45],kernel at fixed k,-1.1371259514662708
+r0f3,0,3,GP-ARD [k=45],GP-iso [k=45],kernel at fixed k,2.3918083554812175
+r0f4,0,4,GP-ARD [k=45],GP-iso [k=45],kernel at fixed k,-1.346794050724967
+r1f0,1,0,GP-ARD [k=45],GP-iso [k=45],kernel at fixed k,-0.7385471789201796
+r1f1,1,1,GP-ARD [k=45],GP-iso [k=45],kernel at fixed k,-1.2354906798157468
+r1f2,1,2,GP-ARD [k=45],GP-iso [k=45],kernel at fixed k,-1.6981691672592079
+r1f3,1,3,GP-ARD [k=45],GP-iso [k=45],kernel at fixed k,-0.8861576719857216
+r1f4,1,4,GP-ARD [k=45],GP-iso [k=45],kernel at fixed k,-0.7155402729774942
+r2f0,2,0,GP-ARD [k=45],GP-iso [k=45],kernel at fixed k,-0.9734048931331634
+r2f1,2,1,GP-ARD [k=45],GP-iso [k=45],kernel at fixed k,-1.5245076206511285
+r2f2,2,2,GP-ARD [k=45],GP-iso [k=45],kernel at fixed k,-1.3707151330720162
+r2f3,2,3,GP-ARD [k=45],GP-iso [k=45],kernel at fixed k,-1.256500321258387
+r2f4,2,4,GP-ARD [k=45],GP-iso [k=45],kernel at fixed k,-0.6131840737551975
+r0f0,0,0,GP-iso [k=45],Mean predictor,GP against baseline at matched k,-10.575106085420897
+r0f1,0,1,GP-iso [k=45],Mean predictor,GP against baseline at matched k,-10.610252044392391
+r0f2,0,2,GP-iso [k=45],Mean predictor,GP against baseline at matched k,-10.023419509023627
+r0f3,0,3,GP-iso [k=45],Mean predictor,GP against baseline at matched k,-10.83853821778067
+r0f4,0,4,GP-iso [k=45],Mean predictor,GP against baseline at matched k,-11.078284757104319
+r1f0,1,0,GP-iso [k=45],Mean predictor,GP against baseline at matched k,-10.156596454112762
+r1f1,1,1,GP-iso [k=45],Mean predictor,GP against baseline at matched k,-10.349791851087641
+r1f2,1,2,GP-iso [k=45],Mean predictor,GP against baseline at matched k,-12.977096899877587
+r1f3,1,3,GP-iso [k=45],Mean predictor,GP against baseline at matched k,-10.242965643531235
+r1f4,1,4,GP-iso [k=45],Mean predictor,GP against baseline at matched k,-9.953781279667428
+r2f0,2,0,GP-iso [k=45],Mean predictor,GP against baseline at matched k,-8.897565638987881
+r2f1,2,1,GP-iso [k=45],Mean predictor,GP against baseline at matched k,-11.36643821230324
+r2f2,2,2,GP-iso [k=45],Mean predictor,GP against baseline at matched k,-11.188272320624353
+r2f3,2,3,GP-iso [k=45],Mean predictor,GP against baseline at matched k,-11.132566620605216
+r2f4,2,4,GP-iso [k=45],Mean predictor,GP against baseline at matched k,-10.358765710360856
+r0f0,0,0,GP-ARD [k=45],Mean predictor,GP against baseline at matched k,-11.53688815043921
+r0f1,0,1,GP-ARD [k=45],Mean predictor,GP against baseline at matched k,-11.476298082686908
+r0f2,0,2,GP-ARD [k=45],Mean predictor,GP against baseline at matched k,-11.160545460489898
+r0f3,0,3,GP-ARD [k=45],Mean predictor,GP against baseline at matched k,-8.446729862299453
+r0f4,0,4,GP-ARD [k=45],Mean predictor,GP against baseline at matched k,-12.425078807829285
+r1f0,1,0,GP-ARD [k=45],Mean predictor,GP against baseline at matched k,-10.89514363303294
+r1f1,1,1,GP-ARD [k=45],Mean predictor,GP against baseline at matched k,-11.585282530903386
+r1f2,1,2,GP-ARD [k=45],Mean predictor,GP against baseline at matched k,-14.675266067136796
+r1f3,1,3,GP-ARD [k=45],Mean predictor,GP against baseline at matched k,-11.129123315516958
+r1f4,1,4,GP-ARD [k=45],Mean predictor,GP against baseline at matched k,-10.669321552644924
+r2f0,2,0,GP-ARD [k=45],Mean predictor,GP against baseline at matched k,-9.870970532121046
+r2f1,2,1,GP-ARD [k=45],Mean predictor,GP against baseline at matched k,-12.890945832954369
+r2f2,2,2,GP-ARD [k=45],Mean predictor,GP against baseline at matched k,-12.558987453696371
+r2f3,2,3,GP-ARD [k=45],Mean predictor,GP against baseline at matched k,-12.389066941863604
+r2f4,2,4,GP-ARD [k=45],Mean predictor,GP against baseline at matched k,-10.971949784116054
+r0f0,0,0,GP-iso [k=45],Ridge [all45],GP against baseline at matched k,-0.5099783225278331
+r0f1,0,1,GP-iso [k=45],Ridge [all45],GP against baseline at matched k,-0.0722095547635746
+r0f2,0,2,GP-iso [k=45],Ridge [all45],GP against baseline at matched k,-0.406853212007098
+r0f3,0,3,GP-iso [k=45],Ridge [all45],GP against baseline at matched k,-0.2183572075137712
+r0f4,0,4,GP-iso [k=45],Ridge [all45],GP against baseline at matched k,-0.33784084427146155
+r1f0,1,0,GP-iso [k=45],Ridge [all45],GP against baseline at matched k,-0.5356723266318211
+r1f1,1,1,GP-iso [k=45],Ridge [all45],GP against baseline at matched k,-0.3329838478701297
+r1f2,1,2,GP-iso [k=45],Ridge [all45],GP against baseline at matched k,-0.3997956732013641
+r1f3,1,3,GP-iso [k=45],Ridge [all45],GP against baseline at matched k,-0.4462405388191497
+r1f4,1,4,GP-iso [k=45],Ridge [all45],GP against baseline at matched k,-0.4254117934459716
+r2f0,2,0,GP-iso [k=45],Ridge [all45],GP against baseline at matched k,-0.38687765404722363
+r2f1,2,1,GP-iso [k=45],Ridge [all45],GP against baseline at matched k,-0.25516699710835233
+r2f2,2,2,GP-iso [k=45],Ridge [all45],GP against baseline at matched k,-0.355529049066277
+r2f3,2,3,GP-iso [k=45],Ridge [all45],GP against baseline at matched k,-0.25937040001387457
+r2f4,2,4,GP-iso [k=45],Ridge [all45],GP against baseline at matched k,-0.324091000708548
+r0f0,0,0,GP-ARD [k=45],Ridge [all45],GP against baseline at matched k,-1.4717603875461465
+r0f1,0,1,GP-ARD [k=45],Ridge [all45],GP against baseline at matched k,-0.9382555930580914
+r0f2,0,2,GP-ARD [k=45],Ridge [all45],GP against baseline at matched k,-1.5439791634733688
+r0f3,0,3,GP-ARD [k=45],Ridge [all45],GP against baseline at matched k,2.1734511479674463
+r0f4,0,4,GP-ARD [k=45],Ridge [all45],GP against baseline at matched k,-1.6846348949964285
+r1f0,1,0,GP-ARD [k=45],Ridge [all45],GP against baseline at matched k,-1.2742195055520007
+r1f1,1,1,GP-ARD [k=45],Ridge [all45],GP against baseline at matched k,-1.5684745276858765
+r1f2,1,2,GP-ARD [k=45],Ridge [all45],GP against baseline at matched k,-2.097964840460572
+r1f3,1,3,GP-ARD [k=45],Ridge [all45],GP against baseline at matched k,-1.3323982108048713
+r1f4,1,4,GP-ARD [k=45],Ridge [all45],GP against baseline at matched k,-1.1409520664234658
+r2f0,2,0,GP-ARD [k=45],Ridge [all45],GP against baseline at matched k,-1.360282547180387
+r2f1,2,1,GP-ARD [k=45],Ridge [all45],GP against baseline at matched k,-1.7796746177594809
+r2f2,2,2,GP-ARD [k=45],Ridge [all45],GP against baseline at matched k,-1.7262441821382932
+r2f3,2,3,GP-ARD [k=45],Ridge [all45],GP against baseline at matched k,-1.5158707212722615
+r2f4,2,4,GP-ARD [k=45],Ridge [all45],GP against baseline at matched k,-0.9372750744637455
+r0f0,0,0,GP-iso [k=45],BayesianRidge [all45],GP against baseline at matched k,-0.5199006744370251
+r0f1,0,1,GP-iso [k=45],BayesianRidge [all45],GP against baseline at matched k,-0.10354242975310024
+r0f2,0,2,GP-iso [k=45],BayesianRidge [all45],GP against baseline at matched k,-0.33448125889786073
+r0f3,0,3,GP-iso [k=45],BayesianRidge [all45],GP against baseline at matched k,-0.24112563165269885
+r0f4,0,4,GP-iso [k=45],BayesianRidge [all45],GP against baseline at matched k,-0.3417395600504136
+r1f0,1,0,GP-iso [k=45],BayesianRidge [all45],GP against baseline at matched k,-0.5306583422681816
+r1f1,1,1,GP-iso [k=45],BayesianRidge [all45],GP against baseline at matched k,-0.34825593692421464
+r1f2,1,2,GP-iso [k=45],BayesianRidge [all45],GP against baseline at matched k,-0.4300789724237939
+r1f3,1,3,GP-iso [k=45],BayesianRidge [all45],GP against baseline at matched k,-0.4923370900203299
+r1f4,1,4,GP-iso [k=45],BayesianRidge [all45],GP against baseline at matched k,-0.4054298904621887
+r2f0,2,0,GP-iso [k=45],BayesianRidge [all45],GP against baseline at matched k,-0.3831143323930988
+r2f1,2,1,GP-iso [k=45],BayesianRidge [all45],GP against baseline at matched k,-0.2566970568289353
+r2f2,2,2,GP-iso [k=45],BayesianRidge [all45],GP against baseline at matched k,-0.3747358539792853
+r2f3,2,3,GP-iso [k=45],BayesianRidge [all45],GP against baseline at matched k,-0.3075103265468253
+r2f4,2,4,GP-iso [k=45],BayesianRidge [all45],GP against baseline at matched k,-0.30442869045955057
+r0f0,0,0,GP-ARD [k=45],BayesianRidge [all45],GP against baseline at matched k,-1.4816827394553385
+r0f1,0,1,GP-ARD [k=45],BayesianRidge [all45],GP against baseline at matched k,-0.969588468047617
+r0f2,0,2,GP-ARD [k=45],BayesianRidge [all45],GP against baseline at matched k,-1.4716072103641316
+r0f3,0,3,GP-ARD [k=45],BayesianRidge [all45],GP against baseline at matched k,2.1506827238285187
+r0f4,0,4,GP-ARD [k=45],BayesianRidge [all45],GP against baseline at matched k,-1.6885336107753806
+r1f0,1,0,GP-ARD [k=45],BayesianRidge [all45],GP against baseline at matched k,-1.2692055211883613
+r1f1,1,1,GP-ARD [k=45],BayesianRidge [all45],GP against baseline at matched k,-1.5837466167399614
+r1f2,1,2,GP-ARD [k=45],BayesianRidge [all45],GP against baseline at matched k,-2.1282481396830017
+r1f3,1,3,GP-ARD [k=45],BayesianRidge [all45],GP against baseline at matched k,-1.3784947620060515
+r1f4,1,4,GP-ARD [k=45],BayesianRidge [all45],GP against baseline at matched k,-1.120970163439683
+r2f0,2,0,GP-ARD [k=45],BayesianRidge [all45],GP against baseline at matched k,-1.3565192255262621
+r2f1,2,1,GP-ARD [k=45],BayesianRidge [all45],GP against baseline at matched k,-1.7812046774800638
+r2f2,2,2,GP-ARD [k=45],BayesianRidge [all45],GP against baseline at matched k,-1.7454509870513015
+r2f3,2,3,GP-ARD [k=45],BayesianRidge [all45],GP against baseline at matched k,-1.5640106478052123
+r2f4,2,4,GP-ARD [k=45],BayesianRidge [all45],GP against baseline at matched k,-0.917612764214748
+r0f0,0,0,GP-iso [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-2.033285595811969
+r0f1,0,1,GP-iso [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-3.1195514529140476
+r0f2,0,2,GP-iso [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-1.9369391241209373
+r0f3,0,3,GP-iso [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-1.6473993358688
+r0f4,0,4,GP-iso [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-1.7456899182926247
+r1f0,1,0,GP-iso [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-2.4265531400791103
+r1f1,1,1,GP-iso [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-2.396407774706888
+r1f2,1,2,GP-iso [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-2.2914807108495427
+r1f3,1,3,GP-iso [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-2.2441652138092056
+r1f4,1,4,GP-iso [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-2.0655244736002416
+r2f0,2,0,GP-iso [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-1.0659012157576129
+r2f1,2,1,GP-iso [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-1.974964797748247
+r2f2,2,2,GP-iso [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-2.823299599579137
+r2f3,2,3,GP-iso [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-2.7915283109241673
+r2f4,2,4,GP-iso [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-1.5085593121227365
+r0f0,0,0,GP-ARD [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-2.995067660830282
+r0f1,0,1,GP-ARD [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-3.9855974912085643
+r0f2,0,2,GP-ARD [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-3.074065075587208
+r0f3,0,3,GP-ARD [k=45],GradBoost-fixed [all45],GP against baseline at matched k,0.7444090196124176
+r0f4,0,4,GP-ARD [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-3.0924839690175916
+r1f0,1,0,GP-ARD [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-3.16510031899929
+r1f1,1,1,GP-ARD [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-3.6318984545226347
+r1f2,1,2,GP-ARD [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-3.9896498781087506
+r1f3,1,3,GP-ARD [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-3.1303228857949272
+r1f4,1,4,GP-ARD [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-2.781064746577736
+r2f0,2,0,GP-ARD [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-2.0393061088907762
+r2f1,2,1,GP-ARD [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-3.4994724183993755
+r2f2,2,2,GP-ARD [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-4.194014732651153
+r2f3,2,3,GP-ARD [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-4.048028632182554
+r2f4,2,4,GP-ARD [k=45],GradBoost-fixed [all45],GP against baseline at matched k,-2.121743385877934
+r0f0,0,0,GP-iso [k=45],RandForest-fixed [all45],GP against baseline at matched k,-3.450556832453028
+r0f1,0,1,GP-iso [k=45],RandForest-fixed [all45],GP against baseline at matched k,-4.651596611269417
+r0f2,0,2,GP-iso [k=45],RandForest-fixed [all45],GP against baseline at matched k,-3.5459083080408345
+r0f3,0,3,GP-iso [k=45],RandForest-fixed [all45],GP against baseline at matched k,-3.677989106457003
+r0f4,0,4,GP-iso [k=45],RandForest-fixed [all45],GP against baseline at matched k,-2.6657013152936617
+r1f0,1,0,GP-iso [k=45],RandForest-fixed [all45],GP against baseline at matched k,-4.36947834926503
+r1f1,1,1,GP-iso [k=45],RandForest-fixed [all45],GP against baseline at matched k,-3.8283417896917564
+r1f2,1,2,GP-iso [k=45],RandForest-fixed [all45],GP against baseline at matched k,-4.387252538043254
+r1f3,1,3,GP-iso [k=45],RandForest-fixed [all45],GP against baseline at matched k,-3.775125682553745
+r1f4,1,4,GP-iso [k=45],RandForest-fixed [all45],GP against baseline at matched k,-3.902177005109749
+r2f0,2,0,GP-iso [k=45],RandForest-fixed [all45],GP against baseline at matched k,-2.737517572885408
+r2f1,2,1,GP-iso [k=45],RandForest-fixed [all45],GP against baseline at matched k,-3.7330276030953318
+r2f2,2,2,GP-iso [k=45],RandForest-fixed [all45],GP against baseline at matched k,-4.412516477487717
+r2f3,2,3,GP-iso [k=45],RandForest-fixed [all45],GP against baseline at matched k,-4.196573816925323
+r2f4,2,4,GP-iso [k=45],RandForest-fixed [all45],GP against baseline at matched k,-3.2941450131592536
+r0f0,0,0,GP-ARD [k=45],RandForest-fixed [all45],GP against baseline at matched k,-4.412338897471342
+r0f1,0,1,GP-ARD [k=45],RandForest-fixed [all45],GP against baseline at matched k,-5.517642649563934
+r0f2,0,2,GP-ARD [k=45],RandForest-fixed [all45],GP against baseline at matched k,-4.683034259507105
+r0f3,0,3,GP-ARD [k=45],RandForest-fixed [all45],GP against baseline at matched k,-1.2861807509757854
+r0f4,0,4,GP-ARD [k=45],RandForest-fixed [all45],GP against baseline at matched k,-4.012495366018628
+r1f0,1,0,GP-ARD [k=45],RandForest-fixed [all45],GP against baseline at matched k,-5.10802552818521
+r1f1,1,1,GP-ARD [k=45],RandForest-fixed [all45],GP against baseline at matched k,-5.063832469507503
+r1f2,1,2,GP-ARD [k=45],RandForest-fixed [all45],GP against baseline at matched k,-6.085421705302462
+r1f3,1,3,GP-ARD [k=45],RandForest-fixed [all45],GP against baseline at matched k,-4.661283354539467
+r1f4,1,4,GP-ARD [k=45],RandForest-fixed [all45],GP against baseline at matched k,-4.617717278087243
+r2f0,2,0,GP-ARD [k=45],RandForest-fixed [all45],GP against baseline at matched k,-3.7109224660185713
+r2f1,2,1,GP-ARD [k=45],RandForest-fixed [all45],GP against baseline at matched k,-5.25753522374646
+r2f2,2,2,GP-ARD [k=45],RandForest-fixed [all45],GP against baseline at matched k,-5.783231610559733
+r2f3,2,3,GP-ARD [k=45],RandForest-fixed [all45],GP against baseline at matched k,-5.453074138183711
+r2f4,2,4,GP-ARD [k=45],RandForest-fixed [all45],GP against baseline at matched k,-3.907329086914451
+r0f0,0,0,GP-iso [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-1.6267066337981282
+r0f1,0,1,GP-iso [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-2.5237745726004195
+r0f2,0,2,GP-iso [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-1.4887190297662043
+r0f3,0,3,GP-iso [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-0.8696908504862493
+r0f4,0,4,GP-iso [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-1.172668599783413
+r1f0,1,0,GP-iso [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-1.9752155574106949
+r1f1,1,1,GP-iso [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-1.503275921632099
+r1f2,1,2,GP-iso [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-1.6452497065978484
+r1f3,1,3,GP-iso [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-1.4448603856045281
+r1f4,1,4,GP-iso [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-1.2649677830427501
+r2f0,2,0,GP-iso [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-0.513982674000685
+r2f1,2,1,GP-iso [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-1.1063369237752676
+r2f2,2,2,GP-iso [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-1.9942527981063858
+r2f3,2,3,GP-iso [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-2.3557924060036624
+r2f4,2,4,GP-iso [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-0.8058623227667097
+r0f0,0,0,GP-ARD [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-2.5884886988164415
+r0f1,0,1,GP-ARD [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-3.3898206108949362
+r0f2,0,2,GP-ARD [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-2.625844981232475
+r0f3,0,3,GP-ARD [k=45],GradBoost-tuned [all45],GP against baseline at matched k,1.5221175049949682
+r0f4,0,4,GP-ARD [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-2.51946265050838
+r1f0,1,0,GP-ARD [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-2.7137627363308745
+r1f1,1,1,GP-ARD [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-2.738766601447846
+r1f2,1,2,GP-ARD [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-3.3434188738570563
+r1f3,1,3,GP-ARD [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-2.3310180575902497
+r1f4,1,4,GP-ARD [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-1.9805080560202444
+r2f0,2,0,GP-ARD [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-1.4873875671338483
+r2f1,2,1,GP-ARD [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-2.630844544426396
+r2f2,2,2,GP-ARD [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-3.364967931178402
+r2f3,2,3,GP-ARD [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-3.6122927272620493
+r2f4,2,4,GP-ARD [k=45],GradBoost-tuned [all45],GP against baseline at matched k,-1.4190463965219071
+r0f0,0,0,GP-iso [k=45],RandForest-tuned [all45],GP against baseline at matched k,-3.450556832453028
+r0f1,0,1,GP-iso [k=45],RandForest-tuned [all45],GP against baseline at matched k,-4.638508861867159
+r0f2,0,2,GP-iso [k=45],RandForest-tuned [all45],GP against baseline at matched k,-3.569402286039198
+r0f3,0,3,GP-iso [k=45],RandForest-tuned [all45],GP against baseline at matched k,-3.616160094018858
+r0f4,0,4,GP-iso [k=45],RandForest-tuned [all45],GP against baseline at matched k,-2.671767055656667
+r1f0,1,0,GP-iso [k=45],RandForest-tuned [all45],GP against baseline at matched k,-4.342296246339602
+r1f1,1,1,GP-iso [k=45],RandForest-tuned [all45],GP against baseline at matched k,-3.8283417896917564
+r1f2,1,2,GP-iso [k=45],RandForest-tuned [all45],GP against baseline at matched k,-4.387252538043254
+r1f3,1,3,GP-iso [k=45],RandForest-tuned [all45],GP against baseline at matched k,-3.775125682553745
+r1f4,1,4,GP-iso [k=45],RandForest-tuned [all45],GP against baseline at matched k,-3.8601781429991204
+r2f0,2,0,GP-iso [k=45],RandForest-tuned [all45],GP against baseline at matched k,-2.6899391604024014
+r2f1,2,1,GP-iso [k=45],RandForest-tuned [all45],GP against baseline at matched k,-3.676102210553239
+r2f2,2,2,GP-iso [k=45],RandForest-tuned [all45],GP against baseline at matched k,-4.412516477487717
+r2f3,2,3,GP-iso [k=45],RandForest-tuned [all45],GP against baseline at matched k,-4.183750383509995
+r2f4,2,4,GP-iso [k=45],RandForest-tuned [all45],GP against baseline at matched k,-3.3368223937075614
+r0f0,0,0,GP-ARD [k=45],RandForest-tuned [all45],GP against baseline at matched k,-4.412338897471342
+r0f1,0,1,GP-ARD [k=45],RandForest-tuned [all45],GP against baseline at matched k,-5.504554900161676
+r0f2,0,2,GP-ARD [k=45],RandForest-tuned [all45],GP against baseline at matched k,-4.706528237505468
+r0f3,0,3,GP-ARD [k=45],RandForest-tuned [all45],GP against baseline at matched k,-1.2243517385376403
+r0f4,0,4,GP-ARD [k=45],RandForest-tuned [all45],GP against baseline at matched k,-4.018561106381634
+r1f0,1,0,GP-ARD [k=45],RandForest-tuned [all45],GP against baseline at matched k,-5.080843425259782
+r1f1,1,1,GP-ARD [k=45],RandForest-tuned [all45],GP against baseline at matched k,-5.063832469507503
+r1f2,1,2,GP-ARD [k=45],RandForest-tuned [all45],GP against baseline at matched k,-6.085421705302462
+r1f3,1,3,GP-ARD [k=45],RandForest-tuned [all45],GP against baseline at matched k,-4.661283354539467
+r1f4,1,4,GP-ARD [k=45],RandForest-tuned [all45],GP against baseline at matched k,-4.575718415976615
+r2f0,2,0,GP-ARD [k=45],RandForest-tuned [all45],GP against baseline at matched k,-3.663344053535565
+r2f1,2,1,GP-ARD [k=45],RandForest-tuned [all45],GP against baseline at matched k,-5.200609831204368
+r2f2,2,2,GP-ARD [k=45],RandForest-tuned [all45],GP against baseline at matched k,-5.783231610559733
+r2f3,2,3,GP-ARD [k=45],RandForest-tuned [all45],GP against baseline at matched k,-5.440250704768383
+r2f4,2,4,GP-ARD [k=45],RandForest-tuned [all45],GP against baseline at matched k,-3.950006467462759
+r0f0,0,0,GP-iso [k=8],Ridge [top8],GP against baseline at matched k,-0.034618077072116726
+r0f1,0,1,GP-iso [k=8],Ridge [top8],GP against baseline at matched k,-0.0601309273143098
+r0f2,0,2,GP-iso [k=8],Ridge [top8],GP against baseline at matched k,-0.011274341030454771
+r0f3,0,3,GP-iso [k=8],Ridge [top8],GP against baseline at matched k,0.03012909818320164
+r0f4,0,4,GP-iso [k=8],Ridge [top8],GP against baseline at matched k,0.02329578456839254
+r1f0,1,0,GP-iso [k=8],Ridge [top8],GP against baseline at matched k,-0.049047871994457815
+r1f1,1,1,GP-iso [k=8],Ridge [top8],GP against baseline at matched k,-0.017499080056921912
+r1f2,1,2,GP-iso [k=8],Ridge [top8],GP against baseline at matched k,0.010841265849627746
+r1f3,1,3,GP-iso [k=8],Ridge [top8],GP against baseline at matched k,-0.12776658067655955
+r1f4,1,4,GP-iso [k=8],Ridge [top8],GP against baseline at matched k,-0.2864301217217262
+r2f0,2,0,GP-iso [k=8],Ridge [top8],GP against baseline at matched k,-0.4754608771896933
+r2f1,2,1,GP-iso [k=8],Ridge [top8],GP against baseline at matched k,-0.12877874594959238
+r2f2,2,2,GP-iso [k=8],Ridge [top8],GP against baseline at matched k,-0.014677460036103263
+r2f3,2,3,GP-iso [k=8],Ridge [top8],GP against baseline at matched k,0.05277825111375467
+r2f4,2,4,GP-iso [k=8],Ridge [top8],GP against baseline at matched k,0.048398344152534634
+r0f0,0,0,GP-ARD [k=8],Ridge [top8],GP against baseline at matched k,-0.344478837179107
+r0f1,0,1,GP-ARD [k=8],Ridge [top8],GP against baseline at matched k,-0.2311570310823079
+r0f2,0,2,GP-ARD [k=8],Ridge [top8],GP against baseline at matched k,-0.11462712602507352
+r0f3,0,3,GP-ARD [k=8],Ridge [top8],GP against baseline at matched k,0.06409975001357271
+r0f4,0,4,GP-ARD [k=8],Ridge [top8],GP against baseline at matched k,-0.2678714961999127
+r1f0,1,0,GP-ARD [k=8],Ridge [top8],GP against baseline at matched k,0.21062116299604572
+r1f1,1,1,GP-ARD [k=8],Ridge [top8],GP against baseline at matched k,0.35657540804331767
+r1f2,1,2,GP-ARD [k=8],Ridge [top8],GP against baseline at matched k,-0.1760665451450567
+r1f3,1,3,GP-ARD [k=8],Ridge [top8],GP against baseline at matched k,-0.4311089769458034
+r1f4,1,4,GP-ARD [k=8],Ridge [top8],GP against baseline at matched k,-0.36662090426279104
+r2f0,2,0,GP-ARD [k=8],Ridge [top8],GP against baseline at matched k,-0.5671318687761762
+r2f1,2,1,GP-ARD [k=8],Ridge [top8],GP against baseline at matched k,-0.05965315449334252
+r2f2,2,2,GP-ARD [k=8],Ridge [top8],GP against baseline at matched k,-0.1483653297483496
+r2f3,2,3,GP-ARD [k=8],Ridge [top8],GP against baseline at matched k,0.034257708085737804
+r2f4,2,4,GP-ARD [k=8],Ridge [top8],GP against baseline at matched k,-0.17247242981035438
+r0f0,0,0,GP-iso [k=8],BayesianRidge [top8],GP against baseline at matched k,-0.026987575249925122
+r0f1,0,1,GP-iso [k=8],BayesianRidge [top8],GP against baseline at matched k,-0.05738010637527857
+r0f2,0,2,GP-iso [k=8],BayesianRidge [top8],GP against baseline at matched k,-0.009916929795561913
+r0f3,0,3,GP-iso [k=8],BayesianRidge [top8],GP against baseline at matched k,0.0316860082684034
+r0f4,0,4,GP-iso [k=8],BayesianRidge [top8],GP against baseline at matched k,0.021809725487783815
+r1f0,1,0,GP-iso [k=8],BayesianRidge [top8],GP against baseline at matched k,-0.047890575530979085
+r1f1,1,1,GP-iso [k=8],BayesianRidge [top8],GP against baseline at matched k,-0.015100169693928578
+r1f2,1,2,GP-iso [k=8],BayesianRidge [top8],GP against baseline at matched k,0.0023160495154872507
+r1f3,1,3,GP-iso [k=8],BayesianRidge [top8],GP against baseline at matched k,-0.12606199050275269
+r1f4,1,4,GP-iso [k=8],BayesianRidge [top8],GP against baseline at matched k,-0.28641620110934163
+r2f0,2,0,GP-iso [k=8],BayesianRidge [top8],GP against baseline at matched k,-0.4711698653949128
+r2f1,2,1,GP-iso [k=8],BayesianRidge [top8],GP against baseline at matched k,-0.13007641478882803
+r2f2,2,2,GP-iso [k=8],BayesianRidge [top8],GP against baseline at matched k,-0.012643721363646776
+r2f3,2,3,GP-iso [k=8],BayesianRidge [top8],GP against baseline at matched k,0.05453924326937987
+r2f4,2,4,GP-iso [k=8],BayesianRidge [top8],GP against baseline at matched k,0.04608733463703807
+r0f0,0,0,GP-ARD [k=8],BayesianRidge [top8],GP against baseline at matched k,-0.3368483353569154
+r0f1,0,1,GP-ARD [k=8],BayesianRidge [top8],GP against baseline at matched k,-0.22840621014327667
+r0f2,0,2,GP-ARD [k=8],BayesianRidge [top8],GP against baseline at matched k,-0.11326971479018066
+r0f3,0,3,GP-ARD [k=8],BayesianRidge [top8],GP against baseline at matched k,0.06565666009877447
+r0f4,0,4,GP-ARD [k=8],BayesianRidge [top8],GP against baseline at matched k,-0.2693575552805214
+r1f0,1,0,GP-ARD [k=8],BayesianRidge [top8],GP against baseline at matched k,0.21177845945952445
+r1f1,1,1,GP-ARD [k=8],BayesianRidge [top8],GP against baseline at matched k,0.358974318406311
+r1f2,1,2,GP-ARD [k=8],BayesianRidge [top8],GP against baseline at matched k,-0.1845917614791972
+r1f3,1,3,GP-ARD [k=8],BayesianRidge [top8],GP against baseline at matched k,-0.42940438677199655
+r1f4,1,4,GP-ARD [k=8],BayesianRidge [top8],GP against baseline at matched k,-0.36660698365040645
+r2f0,2,0,GP-ARD [k=8],BayesianRidge [top8],GP against baseline at matched k,-0.5628408569813956
+r2f1,2,1,GP-ARD [k=8],BayesianRidge [top8],GP against baseline at matched k,-0.060950823332578175
+r2f2,2,2,GP-ARD [k=8],BayesianRidge [top8],GP against baseline at matched k,-0.1463315910758931
+r2f3,2,3,GP-ARD [k=8],BayesianRidge [top8],GP against baseline at matched k,0.036018700241363
+r2f4,2,4,GP-ARD [k=8],BayesianRidge [top8],GP against baseline at matched k,-0.17478343932585094
+r0f0,0,0,GP-iso [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.05377433002800913
+r0f1,0,1,GP-iso [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.9518546959606091
+r0f2,0,2,GP-iso [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.6386585834796685
+r0f3,0,3,GP-iso [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.5791832725393187
+r0f4,0,4,GP-iso [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.39972246544267875
+r1f0,1,0,GP-iso [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-1.0723662177545643
+r1f1,1,1,GP-iso [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.7405075537788743
+r1f2,1,2,GP-iso [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.550893469525418
+r1f3,1,3,GP-iso [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.7935724052946345
+r1f4,1,4,GP-iso [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.5553873083034739
+r2f0,2,0,GP-iso [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.26026944376648675
+r2f1,2,1,GP-iso [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.40494303790428443
+r2f2,2,2,GP-iso [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.8329996038191538
+r2f3,2,3,GP-iso [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.9926397904130999
+r2f4,2,4,GP-iso [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.7164322659232605
+r0f0,0,0,GP-ARD [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.3636350901349994
+r0f1,0,1,GP-ARD [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-1.1228807997286072
+r0f2,0,2,GP-ARD [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.7420113684742873
+r0f3,0,3,GP-ARD [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.5452126207089476
+r0f4,0,4,GP-ARD [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.690889746210984
+r1f0,1,0,GP-ARD [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.8126971827640608
+r1f1,1,1,GP-ARD [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.36643306567863476
+r1f2,1,2,GP-ARD [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.7378012805201024
+r1f3,1,3,GP-ARD [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-1.0969148015638783
+r1f4,1,4,GP-ARD [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.6355780908445388
+r2f0,2,0,GP-ARD [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.3519404353529696
+r2f1,2,1,GP-ARD [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.3358174464480346
+r2f2,2,2,GP-ARD [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.9666874735314002
+r2f3,2,3,GP-ARD [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-1.0111603334411168
+r2f4,2,4,GP-ARD [k=8],GradBoost-fixed [top8],GP against baseline at matched k,-0.9373030398861495
+r0f0,0,0,GP-iso [k=8],RandForest-fixed [top8],GP against baseline at matched k,0.13829233170950772
+r0f1,0,1,GP-iso [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.5495556126422354
+r0f2,0,2,GP-iso [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.658104299858274
+r0f3,0,3,GP-iso [k=8],RandForest-fixed [top8],GP against baseline at matched k,-1.163464506937106
+r0f4,0,4,GP-iso [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.1417893329359483
+r1f0,1,0,GP-iso [k=8],RandForest-fixed [top8],GP against baseline at matched k,-1.5883221407116865
+r1f1,1,1,GP-iso [k=8],RandForest-fixed [top8],GP against baseline at matched k,-1.2392561155413144
+r1f2,1,2,GP-iso [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.115861204566853
+r1f3,1,3,GP-iso [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.7204889436686734
+r1f4,1,4,GP-iso [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.9787857305620653
+r2f0,2,0,GP-iso [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.8353597825261128
+r2f1,2,1,GP-iso [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.707403768992811
+r2f2,2,2,GP-iso [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.299428349409407
+r2f3,2,3,GP-iso [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.6207581805303635
+r2f4,2,4,GP-iso [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.5340563350796446
+r0f0,0,0,GP-ARD [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.17156842839748254
+r0f1,0,1,GP-ARD [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.7205817164102335
+r0f2,0,2,GP-ARD [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.7614570848528928
+r0f3,0,3,GP-ARD [k=8],RandForest-fixed [top8],GP against baseline at matched k,-1.1294938551067348
+r0f4,0,4,GP-ARD [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.43295661370425353
+r1f0,1,0,GP-ARD [k=8],RandForest-fixed [top8],GP against baseline at matched k,-1.328653105721183
+r1f1,1,1,GP-ARD [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.8651816274410749
+r1f2,1,2,GP-ARD [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.30276901556153746
+r1f3,1,3,GP-ARD [k=8],RandForest-fixed [top8],GP against baseline at matched k,-1.0238313399379173
+r1f4,1,4,GP-ARD [k=8],RandForest-fixed [top8],GP against baseline at matched k,-1.0589765131031301
+r2f0,2,0,GP-ARD [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.9270307741125956
+r2f1,2,1,GP-ARD [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.6382781775365611
+r2f2,2,2,GP-ARD [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.4331162191216533
+r2f3,2,3,GP-ARD [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.6392787235583803
+r2f4,2,4,GP-ARD [k=8],RandForest-fixed [top8],GP against baseline at matched k,-0.7549271090425336
+r0f0,0,0,GP-iso [k=8],GradBoost-tuned [top8],GP against baseline at matched k,0.05701564372621881
+r0f1,0,1,GP-iso [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-1.08387049367661
+r0f2,0,2,GP-iso [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.6699014717047111
+r0f3,0,3,GP-iso [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.7606694612769074
+r0f4,0,4,GP-iso [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.2992240978847329
+r1f0,1,0,GP-iso [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-1.1393851281180014
+r1f1,1,1,GP-iso [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.6722532426042918
+r1f2,1,2,GP-iso [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.5143504512638586
+r1f3,1,3,GP-iso [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.8878757996525
+r1f4,1,4,GP-iso [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.6265543600574448
+r2f0,2,0,GP-iso [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.4185541182383776
+r2f1,2,1,GP-iso [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.4763680436640838
+r2f2,2,2,GP-iso [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.8392092239621629
+r2f3,2,3,GP-iso [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-1.051818120106513
+r2f4,2,4,GP-iso [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.788776216525874
+r0f0,0,0,GP-ARD [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.25284511638077145
+r0f1,0,1,GP-ARD [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-1.254896597444608
+r0f2,0,2,GP-ARD [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.7732542566993299
+r0f3,0,3,GP-ARD [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.7266988094465363
+r0f4,0,4,GP-ARD [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.5903913786530381
+r1f0,1,0,GP-ARD [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.8797160931274979
+r1f1,1,1,GP-ARD [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.2981787545040522
+r1f2,1,2,GP-ARD [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.701258262258543
+r1f3,1,3,GP-ARD [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-1.1912181959217438
+r1f4,1,4,GP-ARD [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.7067451425985096
+r2f0,2,0,GP-ARD [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.5102251098248605
+r2f1,2,1,GP-ARD [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.40724245220783395
+r2f2,2,2,GP-ARD [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-0.9728970936744092
+r2f3,2,3,GP-ARD [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-1.07033866313453
+r2f4,2,4,GP-ARD [k=8],GradBoost-tuned [top8],GP against baseline at matched k,-1.009646990488763
+r0f0,0,0,GP-iso [k=8],RandForest-tuned [top8],GP against baseline at matched k,0.016902364671538272
+r0f1,0,1,GP-iso [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.6592808465889473
+r0f2,0,2,GP-iso [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.5711450248214636
+r0f3,0,3,GP-iso [k=8],RandForest-tuned [top8],GP against baseline at matched k,-1.0603412797355842
+r0f4,0,4,GP-iso [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.02236143877871033
+r1f0,1,0,GP-iso [k=8],RandForest-tuned [top8],GP against baseline at matched k,-1.588739052164084
+r1f1,1,1,GP-iso [k=8],RandForest-tuned [top8],GP against baseline at matched k,-1.0363151621232056
+r1f2,1,2,GP-iso [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.4634427329002708
+r1f3,1,3,GP-iso [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.7198035066214725
+r1f4,1,4,GP-iso [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.9377848797176025
+r2f0,2,0,GP-iso [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.7334168261274936
+r2f1,2,1,GP-iso [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.553663199907052
+r2f2,2,2,GP-iso [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.21341520149954274
+r2f3,2,3,GP-iso [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.6452388693159792
+r2f4,2,4,GP-iso [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.5340563350796446
+r0f0,0,0,GP-ARD [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.292958395435452
+r0f1,0,1,GP-ARD [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.8303069503569454
+r0f2,0,2,GP-ARD [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.6744978098160823
+r0f3,0,3,GP-ARD [k=8],RandForest-tuned [top8],GP against baseline at matched k,-1.0263706279052132
+r0f4,0,4,GP-ARD [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.31352871954701556
+r1f0,1,0,GP-ARD [k=8],RandForest-tuned [top8],GP against baseline at matched k,-1.3290700171735805
+r1f1,1,1,GP-ARD [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.662240674022966
+r1f2,1,2,GP-ARD [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.6503505438949553
+r1f3,1,3,GP-ARD [k=8],RandForest-tuned [top8],GP against baseline at matched k,-1.0231459028907164
+r1f4,1,4,GP-ARD [k=8],RandForest-tuned [top8],GP against baseline at matched k,-1.0179756622586673
+r2f0,2,0,GP-ARD [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.8250878177139764
+r2f1,2,1,GP-ARD [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.4845376084508022
+r2f2,2,2,GP-ARD [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.34710307121178907
+r2f3,2,3,GP-ARD [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.663759412343996
+r2f4,2,4,GP-ARD [k=8],RandForest-tuned [top8],GP against baseline at matched k,-0.7549271090425336

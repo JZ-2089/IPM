@@ -1,0 +1,16 @@
+{
+  "training_percentile_holdout_perturbation_invariant": true,
+  "training_range_holdout_perturbation_invariant": true,
+  "single_gaussian_quantile_error": 1.3367085216486885e-13,
+  "bimodal_quantile_error": 0.0,
+  "bimodal_cdf_residual": 1.0408340855860843e-17,
+  "mixture_quantile_cdf_tolerance": 1e-10,
+  "uniform_parameter_quantiles": [
+    [
+      0.025,
+      0.9750000000000104
+    ]
+  ],
+  "endpoint_density_mode_detected": true,
+  "cases_outside_prior_retained": true
+}

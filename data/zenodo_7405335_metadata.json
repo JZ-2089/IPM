@@ -1,0 +1,265 @@
+{
+  "created": "2023-03-28T12:24:32.959854+00:00",
+  "modified": "2023-06-13T08:36:07.242087+00:00",
+  "id": 7405335,
+  "conceptrecid": "7405334",
+  "doi": "10.5281/zenodo.7405335",
+  "conceptdoi": "10.5281/zenodo.7405334",
+  "doi_url": "https://doi.org/10.5281/zenodo.7405335",
+  "metadata": {
+    "title": "Cell to Whole Organ Global Sensitivity Analysis on a Four-chamber Heart Electromechanics Model Using Gaussian Processes Emulators - Training Datasets",
+    "doi": "10.5281/zenodo.7405335",
+    "publication_date": "2022-12-06",
+    "description": "<p>This database contains all training datasets for the Gaussian processes emulators (GPEs) trained in the study entitled &quot;Cell to Whole Organ Global Sensitivity Analysis on a Four-chamber Electromechanics Model Using Gaussian Processes Emulators&quot;, submitted to PLOS Computational Biology.</p>\n\n<p>Every folder contains two csv files:</p>\n\n<p>- parameters.csv: the rows are the samples and the columns represent the parameters that were varied in the analysis</p>\n\n<p>- outputs.csv: the rows are the samples and the columns represent the values for the output features simulated for each sample</p>\n\n<p>In ventricular_cell_model, there are four folders:</p>\n\n<p>- ionic: ToR-ORd model samples used to train GPEs to predict the ventricular calcium transient features</p>\n\n<p>- contraction_isometric_stretch1.0: ToR-ORd model coupled with the Land contraction model samples used to train GPEs to predict the ventricular active tension transient features. The simulations were isometric contractions with no strain (or stretch 1.0).</p>\n\n<p>- contraction_isometric_stretch1.1: ToR-ORd model coupled with the Land contraction model samples used to train GPEs to predict the ventricular active tension transient features. The simulations were isometric contractions with 0.1 strain (or stretch 1.1).</p>\n\n<p>- contraction_isotonic: ToR-ORd model coupled with the Land contraction model samples used to train GPEs to predict the ventricular active tension transient features. The simulations were isotonic.</p>\n\n<p>The folder atrial_contraction_model follows the same structure, but the ionic model was Courtemanche, used to represent an atrial rather than ventricular calcium transient.</p>\n\n<p>The folder tissue_electrophysiology contains the training dataset for the GPEs to predict total atrial and ventricular activation times with an Eikonal model.</p>\n\n<p>The folder passive_mechanics contains the training dataset for the GPEs to predict inflated volumes and mean atrial and ventricular fiber strains for a passive inflation.</p>\n\n<p>The folder CircAdapt contains the training dataset for the GPEs to predict four-chamber pressure and volume features with the CircAdapt ODE model.</p>\n\n<p>Finally, the folder fourchamber contains the samples generated with a 3D-0D four-chamber electromechanics model to predict pressure and volume biomarkers for cardiac function.</p>\n\n<p>The details about the model can be found in the original publication.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Marina Strocchi",
+        "affiliation": "King's College London and Imperial College London",
+        "orcid": "0000-0003-1312-251X"
+      },
+      {
+        "name": "Stefano Longobardi",
+        "affiliation": "King's College London"
+      },
+      {
+        "name": "Christoph M. Augustin",
+        "affiliation": "Medical University of Graz and BioTechMed-Graz"
+      },
+      {
+        "name": "Matthias A. F. Gsell",
+        "affiliation": "Medical University of Graz"
+      },
+      {
+        "name": "Argyrios Petras",
+        "affiliation": "Johann Radon Institute for Computational and Applied Mathematics (RICAM)"
+      },
+      {
+        "name": "Christopher A. Rinaldi",
+        "affiliation": "King's College London and Guy's and St Thomas' NHS Foundation Trust"
+      },
+      {
+        "name": "Edward J Vigmond",
+        "affiliation": "University of Bordeaux and IHU Lyric"
+      },
+      {
+        "name": "Gernot Plank",
+        "affiliation": "Medical University of Graz and BioTechMed-Graz"
+      },
+      {
+        "name": "Chris J. Oates",
+        "affiliation": "Newcastle University"
+      },
+      {
+        "name": "Richarad D. Wilkinson",
+        "affiliation": "University of Nottingham"
+      },
+      {
+        "name": "Steven A. Niederer",
+        "affiliation": "King's College London, The Alan Turing Institute and Imperial College London"
+      }
+    ],
+    "keywords": [
+      "Four-chamber model, Heart model, Electromechanics, Gaussian processes emulators, Global sensitivity analysis, Cardiac function, Finite element"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.1371/journal.pcbi.1011257",
+        "relation": "isCitedBy",
+        "resource_type": "publication-article",
+        "scheme": "doi"
+      }
+    ],
+    "language": "eng",
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "grants": [
+      {
+        "code": "I 4652",
+        "internal_id": "10.13039/501100002428::I 4652",
+        "funder": {
+          "name": "FWF Austrian Science Fund",
+          "doi": "10.13039/501100002428",
+          "acronym": "FWF"
+        },
+        "title": "SICVALVES - Multiscale Modeling of Valvular Heart Diseases",
+        "program": "I"
+      },
+      {
+        "code": "EP/X03870X/1",
+        "internal_id": "10.13039/100014013::EP/X03870X/1",
+        "funder": {
+          "name": "UK Research and Innovation",
+          "doi": "10.13039/100014013",
+          "acronym": "UKRI"
+        },
+        "title": "The Alan Turing Institute 22/23 - Core and Additional Funding",
+        "program": "EPSRC"
+      },
+      {
+        "code": "EP/P01268X/1",
+        "internal_id": "10.13039/100014013::EP/P01268X/1",
+        "funder": {
+          "name": "UK Research and Innovation",
+          "doi": "10.13039/100014013",
+          "acronym": "UKRI"
+        },
+        "title": "Uncertainty Quantification in Prospective and Predictive Patient Specific Cardiac Models",
+        "program": "EPSRC"
+      },
+      {
+        "code": "ANR-10-IAHU-0004",
+        "internal_id": "10.13039/501100001665::ANR-10-IAHU-0004",
+        "funder": {
+          "name": "Agence Nationale de la Recherche",
+          "doi": "10.13039/501100001665",
+          "acronym": "ANR"
+        },
+        "title": "L'Institut de Rythmologie et modélisation Cardiaque",
+        "acronym": "LIRYC"
+      },
+      {
+        "code": "680969",
+        "internal_id": "10.13039/501100000780::680969",
+        "funder": {
+          "name": "European Commission",
+          "doi": "10.13039/501100000780",
+          "acronym": "EC"
+        },
+        "title": "ERA-NET on cardiovascular diseases to implement joint transnational research projects and set up international cooperations",
+        "acronym": "ERA-CVD",
+        "program": "H2020-EU.3.1.",
+        "url": "https://cordis.europa.eu/projects/680969"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "7405334"
+          }
+        }
+      ]
+    },
+    "notes": "This work was supported by the Wellcome/EPSRC Centre for Medical Engineering (WT 203148/Z/16/Z). SAN is supported by NIH R01-HL152256, ERC PREDICT-HF 453 (864055), BHF (RG/20/4/34803), EPSRC (EP/P01268X/1). This work was supported by the Technology Missions Fund under the EPSRC Grant EP/X03870X/1 &amp; The Alan Turing Institute. This study received financial support from the French Government as part of the \"Investments of the Future\" program managed by the National Research Agency (ANR) (ANR-10-IAHU-04). This research has received funding from the European Union's Horizon 2020 research and innovation programme under the ERA-NET co-fund action No. 680969 (ERA-CVD SICVALVES) funded by the Austrian Science Fund (FWF), Grant I 4652-B to CMA. Dr Petras A. was partially supported by the State of Upper Austria. This work used the ARCHER2 UK National Supercomputing Service (https://www.archer2.ac.uk). Dr Neic A. is employed by NumeriCor GmbH, Graz, Austria."
+  },
+  "title": "Cell to Whole Organ Global Sensitivity Analysis on a Four-chamber Heart Electromechanics Model Using Gaussian Processes Emulators - Training Datasets",
+  "links": {
+    "self": "https://zenodo.org/api/records/7405335",
+    "self_html": "https://zenodo.org/records/7405335",
+    "preview_html": "https://zenodo.org/records/7405335?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.7405335",
+    "self_doi": "https://doi.org/10.5281/zenodo.7405335",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.7405335",
+    "reserve_doi": "https://zenodo.org/api/records/7405335/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/7405334",
+    "parent_html": "https://zenodo.org/records/7405334",
+    "parent_doi": "https://doi.org/10.5281/zenodo.7405334",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.7405334",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:7405335/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:7405335/sequence/default",
+    "files": "https://zenodo.org/api/records/7405335/files",
+    "media_files": "https://zenodo.org/api/records/7405335/media-files",
+    "latest": "https://zenodo.org/api/records/7405335/versions/latest",
+    "latest_html": "https://zenodo.org/records/7405335/latest",
+    "versions": "https://zenodo.org/api/records/7405335/versions",
+    "draft": "https://zenodo.org/api/records/7405335/draft",
+    "access_links": "https://zenodo.org/api/records/7405335/access/links",
+    "access_grants": "https://zenodo.org/api/records/7405335/access/grants",
+    "access_users": "https://zenodo.org/api/records/7405335/access/users",
+    "access_request": "https://zenodo.org/api/records/7405335/access/request",
+    "access": "https://zenodo.org/api/records/7405335/access",
+    "communities": "https://zenodo.org/api/records/7405335/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/7405335/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/7405335/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/7405335/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/7405335/quota-increase",
+    "requests": "https://zenodo.org/api/records/7405335/requests"
+  },
+  "updated": "2023-06-13T08:36:07.242087+00:00",
+  "recid": "7405335",
+  "revision": 4,
+  "files": [
+    {
+      "id": "334413a1-2a40-4542-8ca7-f2313f3a1069",
+      "key": "CircAdapt.tar.xz",
+      "size": 79768,
+      "checksum": "md5:e3d2ee66ef8932693046fd32327662e3",
+      "links": {
+        "self": "https://zenodo.org/api/records/7405335/files/CircAdapt.tar.xz/content"
+      }
+    },
+    {
+      "id": "7fe2b7d3-1623-446c-8e7a-42f93846623a",
+      "key": "atrial_cell_model.tar.xz",
+      "size": 424584,
+      "checksum": "md5:f0eb356585799aff5c79acefb9be280e",
+      "links": {
+        "self": "https://zenodo.org/api/records/7405335/files/atrial_cell_model.tar.xz/content"
+      }
+    },
+    {
+      "id": "82fdbd3c-89e3-40cc-b33b-a971d6f56eb2",
+      "key": "tissue_electrophysiology.tar.xz",
+      "size": 5208,
+      "checksum": "md5:ef4c21aef04568b43efad088d3f38b1c",
+      "links": {
+        "self": "https://zenodo.org/api/records/7405335/files/tissue_electrophysiology.tar.xz/content"
+      }
+    },
+    {
+      "id": "71cd36ed-5b00-4e45-a564-599a0840a527",
+      "key": "passive_mechanics.tar.xz",
+      "size": 9724,
+      "checksum": "md5:b00377065da70e21caeebd9c2fcc7d94",
+      "links": {
+        "self": "https://zenodo.org/api/records/7405335/files/passive_mechanics.tar.xz/content"
+      }
+    },
+    {
+      "id": "492707c2-1921-4fc1-af58-7cd715306cbf",
+      "key": "fourchamber.tar.xz",
+      "size": 80364,
+      "checksum": "md5:665a1dc951ca21c3f0415f3e7893f955",
+      "links": {
+        "self": "https://zenodo.org/api/records/7405335/files/fourchamber.tar.xz/content"
+      }
+    },
+    {
+      "id": "be33c664-f208-401b-a38b-821778124280",
+      "key": "ventricular_cell_model.tar.xz",
+      "size": 544168,
+      "checksum": "md5:3fb2b6ee5112ce9f846e259b62ea7073",
+      "links": {
+        "self": "https://zenodo.org/api/records/7405335/files/ventricular_cell_model.tar.xz/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "107018"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 609,
+    "unique_downloads": 573,
+    "views": 710,
+    "unique_views": 686,
+    "version_downloads": 606,
+    "version_unique_downloads": 572,
+    "version_unique_views": 684,
+    "version_views": 708
+  },
+  "state": "done",
+  "submitted": true
+}

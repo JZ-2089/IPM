@@ -1,0 +1,62 @@
+{
+  "patches": [
+    {
+      "path": "work/results/extval/gp/run_harmonized_gp.py",
+      "change": "Default data directory now uses the canonical prepared source CSVs; no numerical algorithm or setting changed.",
+      "source_sha256": "4218fd27f304ac54e562b256acb2088a20b55ea41b59d31632d08721b3708111"
+    },
+    {
+      "path": "work/results/extval/gp/validate_artifacts.py",
+      "change": "Default data directory now uses the canonical prepared source CSVs; no numerical algorithm or setting changed.",
+      "source_sha256": "bea62b6ea8bfd1cf59d153c92dda35c29b60c4679f545073fcb1aa18713f4876"
+    }
+  ],
+  "metadata_and_log_redactions": [
+    {
+      "path": "work/results/extval/ALL_COMMANDS_AND_EXIT_CODES.json",
+      "source_sha256": "2ec41242f2a66a3cdb5305375e513721de14ed740e687b6987fa8f2f328fbe0c",
+      "published_sha256": "f0825947466c61977342a810493114191c64b21109cc58554298976471c9319d"
+    },
+    {
+      "path": "work/results/extval/environment_full.json",
+      "source_sha256": "1ded36e5bace4198b579d671603c0709e84fddd7256151d56ba08f2256368ea3",
+      "published_sha256": "e698308f0510a9e2c16ac389d6bc4ea2d02edc57a1da495c45119f37531b2246"
+    },
+    {
+      "path": "work/results/extval/ROOT_TOOL_COMMANDS.json",
+      "source_sha256": "163380647d84d03c84abef9ad5bbdadd8ef6a1f7cbb9833db1ced835ded9e316",
+      "published_sha256": "e53ca28c3d5a0ce031fe3a61b534e194dd50a5a44bfdc0bc4d9094464f1db121"
+    },
+    {
+      "path": "work/results/extval/runner_commands.jsonl",
+      "source_sha256": "af3f9295a302c124defcb1eb58b0c1d478b57a7d5ff226044e6220084486ba41",
+      "published_sha256": "1a50fc16e9284e43c838cf611f83e18906db52a20322914bdf78b21ff8743c98"
+    },
+    {
+      "path": "work/results/extval/domain/command_exits.jsonl",
+      "source_sha256": "479d4e6a02855b359e20a24ff6d29dad05a2ab0f5d5ad5c2caceb415e2b25148",
+      "published_sha256": "7e1b275f1b61b746fc7385fef7affadb034955f1a7750c671336557995d5a7c2"
+    },
+    {
+      "path": "work/results/extval/gp/additional_commands.json",
+      "source_sha256": "1140805819f2077a456885aad3a61f3eeeeb65ef7ff6ae10f0f7129125357607",
+      "published_sha256": "3a4357cd66431a10ee53f1f49c320279b200e9ae04dc39555636ffb91da99fe3"
+    },
+    {
+      "path": "work/results/extval/gp/commands.json",
+      "source_sha256": "ff1e3b8a2edbcc272163a62c7e12d0b4a42190e1df998556197a4c7fb092f16a",
+      "published_sha256": "af8f16b224d667879691162ee6271abf8525197c6e9543f876c8f64215af6339"
+    },
+    {
+      "path": "work/results/extval/joint/executed_commands.jsonl",
+      "source_sha256": "1d6346c54de8328f6c7c7c696b96e35af1c57b72c6c0f7d3ce168fca24d4e9ff",
+      "published_sha256": "f3cd019825405eab72998f9caca31faa481c0b95fa65a2ca18f94e01af64f177"
+    },
+    {
+      "path": "work/results/extval/joint/maintenance_commands.jsonl",
+      "source_sha256": "4be0dabbef75cc350b83f28cad6faaa3cee9e9743fab88ceb11f449707eee658",
+      "published_sha256": "184a461b264d75c4fc6384cd94ddcac51636161fc0c67045aa452d05516c5029"
+    }
+  ],
+  "scientific_values_changed": false
+}
