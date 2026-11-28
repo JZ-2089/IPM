@@ -1,0 +1,12 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Original documentation and derived result records created for this deposit are
+licensed under CC BY 4.0. You are free to share and adapt the material for any
+purpose, including commercially, provided that you give appropriate credit,
+provide a link to the licence, and indicate whether changes were made.
+
+Licence deed: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+This notice does not change the independently stated licences or attribution
+requirements of upstream data, third-party software, or cited publications.

@@ -135,7 +135,7 @@ def main():
     parser.add_argument('--skip-manifest',action='store_true',help='For a regenerated working copy with deliberately changed outputs.')
     args=parser.parse_args();start=time.perf_counter()
     if not (RESULTS/'extval/gp/oof_predictions.csv').exists():
-        raise SystemExit('The readable main branch is a source/small-table subset. Download and extract the complete v8-data-code release asset before saved-result verification.')
+        raise SystemExit('The readable main branch is a source/small-table subset. Download and extract the complete v10-data-code release asset before saved-result verification.')
     ensure_data()
     report={'status':'PASS','model_fits_run':0}
     if not args.skip_manifest:report['manifest']=verify_manifest()

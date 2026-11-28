@@ -1,11 +1,12 @@
 {
-  "tag": "v8-data-code",
-  "asset_name": "Cardiac_Reproducibility_v8_Data_Code.zip",
-  "bytes": 242654958,
-  "sha256": "942e530cbd3bc0029bb35aa2c96b2f2fc3bd7eefb92b0c4c58ed1dd79ce8397a",
-  "snapshot_files": 379,
-  "uncompressed_snapshot_bytes": 270674131,
+  "tag": "v10-data-code",
+  "asset_name": "Cardiac_Reproducibility_v10_Data_Code.zip",
+  "bytes": 242754118,
+  "sha256": "932743328a24d14934558279405523cbad8a34079b674dd262472894e29ba045",
+  "snapshot_files": 396,
+  "uncompressed_snapshot_bytes": 270980519,
   "repository": "https://github.com/JZ-2089/IPM",
-  "visibility": "private",
-  "full_release_manifest_sha256": "b29f41551ccbe11d1d6a8f158e4cb084616f4f16891538730407470a7776340f"
+  "visibility": "public",
+  "zenodo_doi": "10.5281/zenodo.24615669",
+  "full_release_manifest_sha256": "2a10903d0ab54c8d3224aa36a105307929102dc4fa4f37b80720923f872fe607"
 }

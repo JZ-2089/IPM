@@ -1,0 +1,46 @@
+[
+  {
+    "action": "compile timing-only instrumented source",
+    "exit_code": 0
+  },
+  {
+    "action": "canonical data SHA256 and saved integrity assertions",
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "<project>\\work\\results\\_runtime\\venv\\Scripts\\python.exe",
+      "-u",
+      "<project>\\work\\results\\reviewer_revision\\v9\\model3_timing\\train_model3_timing_instrumented.py",
+      "--source",
+      "<project>\\work\\results\\_runtime\\data",
+      "--outdir",
+      "<project>\\work\\results\\reviewer_revision\\v9\\model3_timing\\replication_outputs",
+      "--mode",
+      "both",
+      "--all-folds",
+      "--folds",
+      "5",
+      "--epochs",
+      "300",
+      "--warmup-epochs",
+      "40",
+      "--ramp-epochs",
+      "80",
+      "--lambda-physics",
+      "0.10",
+      "--patience",
+      "60",
+      "--seed",
+      "7",
+      "--device",
+      "cpu"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 23.849054099991918
+  },
+  {
+    "action": "ten-fold history/prediction/output-metric/summary exact parity plus protected-input verification",
+    "exit_code": 0
+  }
+]

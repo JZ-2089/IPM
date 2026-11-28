@@ -1,0 +1,167 @@
+[data] parameters: <project>\work\results\_runtime\data\fourchamber\parameters.csv
+[data] outputs:    <project>\work\results\_runtime\data\fourchamber\outputs.csv
+[data] samples:    407
+[data] inputs:     45
+[data] outputs:    20
+
+[outputs]
+  - EDV,lv
+  - EDP,lv
+  - ESV,lv
+  - pMax,lv
+  - dp/dtMax,lv
+  - dp/dtMin,lv
+  - EDV,rv
+  - EDP,rv
+  - ESV,rv
+  - pMax,rv
+  - dp/dtMax,rv
+  - dp/dtMin,rv
+  - EDV,la
+  - ESV,la
+  - VMax,la
+  - pMax,La
+  - EDV,ra
+  - ESV,ra
+  - VMax,ra
+  - pMax,ra
+
+[constraint mapping]
+{
+  "lv_edv": "EDV,lv",
+  "lv_esv": "ESV,lv",
+  "lv_edp": "EDP,lv",
+  "lv_peak_pressure": "pMax,lv",
+  "rv_edv": "EDV,rv",
+  "rv_esv": "ESV,rv",
+  "rv_edp": "EDP,rv",
+  "rv_peak_pressure": "pMax,rv",
+  "positive_outputs": [
+    "EDP,lv",
+    "EDP,rv",
+    "EDV,la",
+    "EDV,lv",
+    "EDV,ra",
+    "EDV,rv",
+    "ESV,la",
+    "ESV,lv",
+    "ESV,ra",
+    "ESV,rv",
+    "pMax,La",
+    "pMax,lv",
+    "pMax,ra",
+    "pMax,rv"
+  ]
+}
+
+[train] mode=baseline, fold=0
+[timing] {"mode": "baseline", "fold": 0, "epochs_executed": 176, "best_epoch_zero_based": 115, "train_rows": 276, "validation_rows": 49, "test_rows": 82, "training_loop_seconds": 1.2990032999950927, "setup_seconds": 2.81001680000918, "post_training_evaluation_seconds": 0.0018014999805018306, "train_one_seconds": 4.110821599984774, "torch_num_threads": 1, "torch_num_interop_threads": 16, "device": "cpu"}
+[result] macro R2=0.8409, standardized RMSE=0.3936, best epoch=115
+[constraints]
+  lv_edv_esv_violation_rate: 0.0
+  rv_edv_esv_violation_rate: 0.0
+  lv_pressure_order_violation_rate: 0.0
+  rv_pressure_order_violation_rate: 0.0
+  positive_output_violation_rate: 0.0
+  mean_relative_stroke_volume_mismatch: 0.08641836554207624
+
+[train] mode=physics, fold=0
+[timing] {"mode": "physics", "fold": 0, "epochs_executed": 176, "best_epoch_zero_based": 115, "train_rows": 276, "validation_rows": 49, "test_rows": 82, "training_loop_seconds": 1.1971114000189118, "setup_seconds": 0.01931859998148866, "post_training_evaluation_seconds": 0.0008264000061899424, "train_one_seconds": 1.2172564000065904, "torch_num_threads": 1, "torch_num_interop_threads": 16, "device": "cpu"}
+[result] macro R2=0.8409, standardized RMSE=0.3936, best epoch=115
+[constraints]
+  lv_edv_esv_violation_rate: 0.0
+  rv_edv_esv_violation_rate: 0.0
+  lv_pressure_order_violation_rate: 0.0
+  rv_pressure_order_violation_rate: 0.0
+  positive_output_violation_rate: 0.0
+  mean_relative_stroke_volume_mismatch: 0.08641836554207624
+
+[train] mode=baseline, fold=1
+[timing] {"mode": "baseline", "fold": 1, "epochs_executed": 183, "best_epoch_zero_based": 122, "train_rows": 276, "validation_rows": 49, "test_rows": 82, "training_loop_seconds": 1.3766844999918249, "setup_seconds": 0.0019088000117335469, "post_training_evaluation_seconds": 0.0007091999868862331, "train_one_seconds": 1.3793024999904446, "torch_num_threads": 1, "torch_num_interop_threads": 16, "device": "cpu"}
+[result] macro R2=0.8166, standardized RMSE=0.4089, best epoch=122
+[constraints]
+  lv_edv_esv_violation_rate: 0.0
+  rv_edv_esv_violation_rate: 0.0
+  lv_pressure_order_violation_rate: 0.0
+  rv_pressure_order_violation_rate: 0.0
+  positive_output_violation_rate: 0.0
+  mean_relative_stroke_volume_mismatch: 0.07718355778844274
+
+[train] mode=physics, fold=1
+[timing] {"mode": "physics", "fold": 1, "epochs_executed": 183, "best_epoch_zero_based": 122, "train_rows": 276, "validation_rows": 49, "test_rows": 82, "training_loop_seconds": 1.2609184999892022, "setup_seconds": 0.0017189000209327787, "post_training_evaluation_seconds": 0.0006376999954227358, "train_one_seconds": 1.2632751000055578, "torch_num_threads": 1, "torch_num_interop_threads": 16, "device": "cpu"}
+[result] macro R2=0.8166, standardized RMSE=0.4089, best epoch=122
+[constraints]
+  lv_edv_esv_violation_rate: 0.0
+  rv_edv_esv_violation_rate: 0.0
+  lv_pressure_order_violation_rate: 0.0
+  rv_pressure_order_violation_rate: 0.0
+  positive_output_violation_rate: 0.0
+  mean_relative_stroke_volume_mismatch: 0.07718355778844274
+
+[train] mode=baseline, fold=2
+[timing] {"mode": "baseline", "fold": 2, "epochs_executed": 223, "best_epoch_zero_based": 162, "train_rows": 277, "validation_rows": 49, "test_rows": 81, "training_loop_seconds": 1.5298669999756385, "setup_seconds": 0.0015845000161789358, "post_training_evaluation_seconds": 0.00067710000439547, "train_one_seconds": 1.5321285999962129, "torch_num_threads": 1, "torch_num_interop_threads": 16, "device": "cpu"}
+[result] macro R2=0.8231, standardized RMSE=0.4094, best epoch=162
+[constraints]
+  lv_edv_esv_violation_rate: 0.0
+  rv_edv_esv_violation_rate: 0.0
+  lv_pressure_order_violation_rate: 0.0
+  rv_pressure_order_violation_rate: 0.0
+  positive_output_violation_rate: 0.0
+  mean_relative_stroke_volume_mismatch: 0.08737748800314575
+
+[train] mode=physics, fold=2
+[timing] {"mode": "physics", "fold": 2, "epochs_executed": 223, "best_epoch_zero_based": 162, "train_rows": 277, "validation_rows": 49, "test_rows": 81, "training_loop_seconds": 1.545553400006611, "setup_seconds": 0.0016211000038310885, "post_training_evaluation_seconds": 0.0006519999878946692, "train_one_seconds": 1.5478264999983367, "torch_num_threads": 1, "torch_num_interop_threads": 16, "device": "cpu"}
+[result] macro R2=0.8231, standardized RMSE=0.4094, best epoch=162
+[constraints]
+  lv_edv_esv_violation_rate: 0.0
+  rv_edv_esv_violation_rate: 0.0
+  lv_pressure_order_violation_rate: 0.0
+  rv_pressure_order_violation_rate: 0.0
+  positive_output_violation_rate: 0.0
+  mean_relative_stroke_volume_mismatch: 0.08737748800314575
+
+[train] mode=baseline, fold=3
+[timing] {"mode": "baseline", "fold": 3, "epochs_executed": 180, "best_epoch_zero_based": 119, "train_rows": 277, "validation_rows": 49, "test_rows": 81, "training_loop_seconds": 1.2258231000159867, "setup_seconds": 0.0016904999793041497, "post_training_evaluation_seconds": 0.0006449999928008765, "train_one_seconds": 1.2281585999880917, "torch_num_threads": 1, "torch_num_interop_threads": 16, "device": "cpu"}
+[result] macro R2=0.8150, standardized RMSE=0.3897, best epoch=119
+[constraints]
+  lv_edv_esv_violation_rate: 0.0
+  rv_edv_esv_violation_rate: 0.0
+  lv_pressure_order_violation_rate: 0.0
+  rv_pressure_order_violation_rate: 0.0
+  positive_output_violation_rate: 0.0
+  mean_relative_stroke_volume_mismatch: 0.08333553907427477
+
+[train] mode=physics, fold=3
+[timing] {"mode": "physics", "fold": 3, "epochs_executed": 180, "best_epoch_zero_based": 119, "train_rows": 277, "validation_rows": 49, "test_rows": 81, "training_loop_seconds": 1.3415813999890815, "setup_seconds": 0.0022597000061068684, "post_training_evaluation_seconds": 0.0006725999992340803, "train_one_seconds": 1.3445136999944225, "torch_num_threads": 1, "torch_num_interop_threads": 16, "device": "cpu"}
+[result] macro R2=0.8150, standardized RMSE=0.3897, best epoch=119
+[constraints]
+  lv_edv_esv_violation_rate: 0.0
+  rv_edv_esv_violation_rate: 0.0
+  lv_pressure_order_violation_rate: 0.0
+  rv_pressure_order_violation_rate: 0.0
+  positive_output_violation_rate: 0.0
+  mean_relative_stroke_volume_mismatch: 0.08333553907427477
+
+[train] mode=baseline, fold=4
+[timing] {"mode": "baseline", "fold": 4, "epochs_executed": 169, "best_epoch_zero_based": 108, "train_rows": 277, "validation_rows": 49, "test_rows": 81, "training_loop_seconds": 1.1818274999968708, "setup_seconds": 0.0023013000027276576, "post_training_evaluation_seconds": 0.0006821000133641064, "train_one_seconds": 1.1848109000129625, "torch_num_threads": 1, "torch_num_interop_threads": 16, "device": "cpu"}
+[result] macro R2=0.8495, standardized RMSE=0.3800, best epoch=108
+[constraints]
+  lv_edv_esv_violation_rate: 0.0
+  rv_edv_esv_violation_rate: 0.0
+  lv_pressure_order_violation_rate: 0.0
+  rv_pressure_order_violation_rate: 0.0
+  positive_output_violation_rate: 0.0
+  mean_relative_stroke_volume_mismatch: 0.08041265450834159
+
+[train] mode=physics, fold=4
+[timing] {"mode": "physics", "fold": 4, "epochs_executed": 169, "best_epoch_zero_based": 108, "train_rows": 277, "validation_rows": 49, "test_rows": 81, "training_loop_seconds": 1.1757780999760143, "setup_seconds": 0.0016195000207517296, "post_training_evaluation_seconds": 0.0006474000110756606, "train_one_seconds": 1.1780450000078417, "torch_num_threads": 1, "torch_num_interop_threads": 16, "device": "cpu"}
+[result] macro R2=0.8495, standardized RMSE=0.3800, best epoch=108
+[constraints]
+  lv_edv_esv_violation_rate: 0.0
+  rv_edv_esv_violation_rate: 0.0
+  lv_pressure_order_violation_rate: 0.0
+  rv_pressure_order_violation_rate: 0.0
+  positive_output_violation_rate: 0.0
+  mean_relative_stroke_volume_mismatch: 0.08041265450834159
+
+Saved results to: <project>\work\results\reviewer_revision\v9\model3_timing\replication_outputs

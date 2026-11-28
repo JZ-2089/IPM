@@ -1,8 +1,8 @@
 # Cardiac simulation emulation: reproducibility data and code
 
-This private repository accompanies the cardiac-emulation manuscript revision. It contains code and recorded results for a one-anatomy simulation study: 407 paired simulations, 45 input parameters and 20 scalar pressure/volume biomarkers. It is not a clinical prediction product. The manuscript and confidential reviewer correspondence are not deposited here.
+This public repository accompanies the cardiac-emulation manuscript revision. It contains code and recorded results for a one-anatomy simulation study: 407 paired simulations, 45 input parameters and 20 scalar pressure/volume biomarkers. It is not a clinical prediction product. The manuscript and confidential reviewer correspondence are not deposited here.
 
-The `main` branch contains readable source code, provenance and small result tables. **The complete data/code snapshot, including all case/draw records, numerical fields and audit logs, is the `Cardiac_Reproducibility_v8_Data_Code.zip` asset in [release v8-data-code](https://github.com/JZ-2089/IPM/releases/tag/v8-data-code).** Download it while signed in with access to this private repository and extract it into a separate folder. The snapshot is self-contained; it does not require an earlier manuscript package. Private repository/release access does not constitute a public data deposit.
+The `main` branch contains readable source code, provenance and small result tables. **The complete data/code snapshot, including all case/draw records, numerical fields, timing evidence and audit logs, is the `Cardiac_Reproducibility_v10_Data_Code.zip` asset in [release v10-data-code](https://github.com/JZ-2089/IPM/releases/tag/v10-data-code).** The public snapshot is self-contained and does not require an earlier manuscript package. A matching archival copy is preserved on Zenodo at [DOI 10.5281/zenodo.24615669](https://doi.org/10.5281/zenodo.24615669).
 
 ## Quick verification
 
@@ -29,6 +29,7 @@ The source archive is only about 80 kB and is included with the release. If abse
 | Original 82-case conditional inverse study and 64 paired draws at positive noise levels | `work/results/reviewer_inverse/` |
 | Equation 37 parameter-threshold exceedance | `work/results/risk_threshold/` |
 | Model 3 five-fold tabular neural surrogate | `scripts/train_physics_informed_fourchamber_surrogate.py`; `work/results/model3_fivefold/` |
+| Model 3 measured training-time evidence | `work/results/model3_timing/` |
 | Synthetic spatial annulus, ten observation draws and three neural initialisations | `work/results/annulus_fd/` |
 | Twenty independent scalar GPs and separate one-parameter posterior propagation | `work/results/extval/gp/` |
 | Corrected joint passive-coefficient/loading inversion | `work/results/extval/joint/` |
@@ -53,7 +54,7 @@ To execute the plan, use a fresh directory below `work/results/`:
 python scripts/reproduce.py --jobs 2 --out work/results/reproduction_01 --run
 ```
 
-The runner copies source/data into the new directory, preserves the deposited records, sets one numerical thread per worker and logs every executed scientific command and exit code. It runs the baseline, repeated forward/inverse/threshold, Model 3, annulus and corrected extension branches. This can take substantial CPU time. The Sobol digitisation and hardware-dependent timing benchmark are supplied separately; they are not run automatically by this plan.
+The runner copies source/data into the new directory, preserves the deposited records, sets one numerical thread per worker and logs every executed scientific command and exit code. It runs the baseline, repeated forward/inverse/threshold, Model 3, annulus and corrected extension branches. This can take substantial CPU time. The Sobol digitisation and hardware-dependent timing benchmark are included as recorded evidence but are not run automatically by this plan.
 
 Four large joint case/draw CSVs are stored losslessly as `.csv.gz`. The repository verifier reads them directly. Before using the original component audit scripts, expand their expected filenames:
 
@@ -67,6 +68,6 @@ Raw GP query caches and per-case computational caches are deliberately omitted b
 
 The unchanged upstream Four-Chamber archive is from [Strocchi et al. (2022), Zenodo v1](https://doi.org/10.5281/zenodo.7405335), distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Dataset and source-article attribution are in `DATA_PROVENANCE.md`, `THIRD_PARTY_NOTICES.md` and `CITATION.bib`. The authors' official original study code is linked there and is not vendored. This repository is a separate analysis implementation.
 
-No new open-source licence grant has been assigned to the original analysis code; the repository owner must select one if broader redistribution is intended. The upstream data and source-article licences remain independent of that decision. See `CODE_LICENSE_STATUS.md`.
+Original analysis code and executable scripts are released under the MIT License. Original documentation and derived result records created for this deposit are released under CC BY 4.0. The upstream data and source-article licences remain independent. See `LICENSE`, `LICENSES/README.md`, `CODE_LICENSE_STATUS.md` and `THIRD_PARTY_NOTICES.md`.
 
 Each distribution has its own `MANIFEST.sha256`: the main-branch manifest covers its source/small-record subset, while the Release manifest covers the complete deposited snapshot. `records/packaging_source_map.json` maps files to the two validated source bundles. `records/portability_changes.json` records local-path redactions and two default-data-directory fixes; numerical values and experiment settings were not changed. Original versions/warnings/command failures are retained rather than discarded. The historical machine-local v5 document-protection checks are excluded because draft manuscripts and the old archive tree are not part of this deposit.

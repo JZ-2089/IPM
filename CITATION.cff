@@ -1,0 +1,62 @@
+cff-version: 1.2.0
+message: "If you use this reproducibility package, please cite the archived release."
+title: "Reproducibility data and code for Gaussian process emulation and conditional parameter recovery in cardiac simulations"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Jiaming
+    affiliation: "University of Glasgow"
+  - family-names: He
+    given-names: Chaocheng
+    affiliation: "School of Information Management, Wuhan University"
+  - family-names: Wu
+    given-names: Jiang
+    affiliation: "School of Information Management, Wuhan University"
+  - family-names: Ding
+    given-names: Yang
+    affiliation: "Alliance Manchester Business School, The University of Manchester; Business School, The University of Edinburgh"
+  - family-names: Gao
+    given-names: Yunfeng
+    affiliation: "East China Normal University"
+version: "v10-data-code"
+date-released: 2026-11-28
+doi: "10.5281/zenodo.24615669"
+repository-code: "https://github.com/JZ-2089/IPM"
+url: "https://doi.org/10.5281/zenodo.24615669"
+license: MIT
+abstract: >-
+  Reproducibility software and derived records for Gaussian process emulation
+  and conditional parameter recovery in cardiac simulations. Original analysis
+  code is MIT-licensed; original documentation and derived records are licensed
+  under CC BY 4.0. Third-party materials retain their stated licences.
+keywords:
+  - cardiac electromechanics
+  - Gaussian process emulation
+  - conditional inverse problem
+  - uncertainty quantification
+  - reproducible research
+preferred-citation:
+  type: software
+  authors:
+    - family-names: Zhang
+      given-names: Jiaming
+      affiliation: "University of Glasgow"
+    - family-names: He
+      given-names: Chaocheng
+      affiliation: "School of Information Management, Wuhan University"
+    - family-names: Wu
+      given-names: Jiang
+      affiliation: "School of Information Management, Wuhan University"
+    - family-names: Ding
+      given-names: Yang
+      affiliation: "Alliance Manchester Business School, The University of Manchester; Business School, The University of Edinburgh"
+    - family-names: Gao
+      given-names: Yunfeng
+      affiliation: "East China Normal University"
+  title: "Reproducibility data and code for Gaussian process emulation and conditional parameter recovery in cardiac simulations"
+  version: "v10-data-code"
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.24615669"
+  url: "https://doi.org/10.5281/zenodo.24615669"

@@ -1,0 +1,19 @@
+{
+  "title": "Reproducibility data and code for Gaussian process emulation and conditional parameter recovery in cardiac simulations",
+  "version": "v10-data-code",
+  "publication_date": "2026-11-28",
+  "doi": "10.5281/zenodo.24615669",
+  "github_release": "https://github.com/JZ-2089/IPM/releases/tag/v10-data-code",
+  "creators": [
+    {"name": "Zhang, Jiaming", "affiliation": "University of Glasgow"},
+    {"name": "He, Chaocheng", "affiliation": "School of Information Management, Wuhan University"},
+    {"name": "Wu, Jiang", "affiliation": "School of Information Management, Wuhan University"},
+    {"name": "Ding, Yang", "affiliation": "Alliance Manchester Business School, The University of Manchester; Business School, The University of Edinburgh"},
+    {"name": "Gao, Yunfeng", "affiliation": "East China Normal University"}
+  ],
+  "licences": {
+    "original_code": "MIT",
+    "original_documentation_and_derived_records": "CC-BY-4.0",
+    "third_party_material": "Retains source licences; see THIRD_PARTY_NOTICES.md and DATA_PROVENANCE.md"
+  }
+}

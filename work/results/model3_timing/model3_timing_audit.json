@@ -1,0 +1,665 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-19T22:55:28.538045+00:00",
+  "completed_utc": "2026-11-19T22:55:53.366473+00:00",
+  "purpose": "New timing-only replication; not a reconstruction of unrecorded original wall time.",
+  "canonical_source_sha256": "f84c3a82edf9e5845c25b27011c8207b4428f557540c3a3054c71443e2763e1c",
+  "instrumented_source_sha256": "19a6fb0dc43b0dd62287952ec9b7f6af778eb82964f5ff534881c9a838d9bc94",
+  "protected_original_file_count": 82,
+  "protected_originals_unchanged": true,
+  "training_loop_scope": "Epoch loop only: minibatch forward/backpropagation/AdamW steps, validation, checkpoint cloning, early-stop checks. Excludes data scaling, model/optimizer initialization, final checkpoint restoration/test inference, CSV/plot export and imports.",
+  "train_one_scope": "From immediately before RNG seeding through data splitting/scaling, model/optimizer creation, epoch loop, checkpoint restoration/test inference and metric calculation; excludes TrainingResult construction and CSV/plot export.",
+  "process_scope": "External subprocess elapsed including imports, loading, all ten sequential fits, inference, CSV exports and all original plotting/aggregation.",
+  "full_subprocess_elapsed_seconds": 23.849054099991918,
+  "training_loop_all_fits_seconds": 13.134148199955234,
+  "fit_order": [
+    {
+      "fold": 0,
+      "mode": "baseline"
+    },
+    {
+      "fold": 0,
+      "mode": "physics"
+    },
+    {
+      "fold": 1,
+      "mode": "baseline"
+    },
+    {
+      "fold": 1,
+      "mode": "physics"
+    },
+    {
+      "fold": 2,
+      "mode": "baseline"
+    },
+    {
+      "fold": 2,
+      "mode": "physics"
+    },
+    {
+      "fold": 3,
+      "mode": "baseline"
+    },
+    {
+      "fold": 3,
+      "mode": "physics"
+    },
+    {
+      "fold": 4,
+      "mode": "baseline"
+    },
+    {
+      "fold": 4,
+      "mode": "physics"
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "n_fits": 5,
+      "epochs_executed": [
+        176,
+        183,
+        223,
+        180,
+        169
+      ],
+      "best_epochs_zero_based": [
+        115,
+        122,
+        162,
+        119,
+        108
+      ],
+      "training_loop_seconds_mean": 1.3226410799950827,
+      "training_loop_seconds_sd_sample": 0.13749927577918852,
+      "training_loop_seconds_median": 1.2990032999950927,
+      "training_loop_seconds_min": 1.1818274999968708,
+      "training_loop_seconds_max": 1.5298669999756385,
+      "training_loop_seconds_total": 6.6132053999754135,
+      "train_one_seconds_total": 9.435222199972486
+    },
+    "physics": {
+      "n_fits": 5,
+      "epochs_executed": [
+        176,
+        183,
+        223,
+        180,
+        169
+      ],
+      "best_epochs_zero_based": [
+        115,
+        122,
+        162,
+        119,
+        108
+      ],
+      "training_loop_seconds_mean": 1.3041885599959642,
+      "training_loop_seconds_sd_sample": 0.14956793857674774,
+      "training_loop_seconds_median": 1.2609184999892022,
+      "training_loop_seconds_min": 1.1757780999760143,
+      "training_loop_seconds_max": 1.545553400006611,
+      "training_loop_seconds_total": 6.520942799979821,
+      "train_one_seconds_total": 6.550916700012749
+    }
+  },
+  "folds": [
+    {
+      "mode": "baseline",
+      "fold": 0,
+      "epochs_executed": 176,
+      "best_epoch_zero_based": 115,
+      "train_rows": 276,
+      "validation_rows": 49,
+      "test_rows": 82,
+      "training_loop_seconds": 1.2990032999950927,
+      "setup_seconds": 2.81001680000918,
+      "post_training_evaluation_seconds": 0.0018014999805018306,
+      "train_one_seconds": 4.110821599984774,
+      "torch_num_threads": 1,
+      "torch_num_interop_threads": 16,
+      "device": "cpu"
+    },
+    {
+      "mode": "physics",
+      "fold": 0,
+      "epochs_executed": 176,
+      "best_epoch_zero_based": 115,
+      "train_rows": 276,
+      "validation_rows": 49,
+      "test_rows": 82,
+      "training_loop_seconds": 1.1971114000189118,
+      "setup_seconds": 0.01931859998148866,
+      "post_training_evaluation_seconds": 0.0008264000061899424,
+      "train_one_seconds": 1.2172564000065904,
+      "torch_num_threads": 1,
+      "torch_num_interop_threads": 16,
+      "device": "cpu"
+    },
+    {
+      "mode": "baseline",
+      "fold": 1,
+      "epochs_executed": 183,
+      "best_epoch_zero_based": 122,
+      "train_rows": 276,
+      "validation_rows": 49,
+      "test_rows": 82,
+      "training_loop_seconds": 1.3766844999918249,
+      "setup_seconds": 0.0019088000117335469,
+      "post_training_evaluation_seconds": 0.0007091999868862331,
+      "train_one_seconds": 1.3793024999904446,
+      "torch_num_threads": 1,
+      "torch_num_interop_threads": 16,
+      "device": "cpu"
+    },
+    {
+      "mode": "physics",
+      "fold": 1,
+      "epochs_executed": 183,
+      "best_epoch_zero_based": 122,
+      "train_rows": 276,
+      "validation_rows": 49,
+      "test_rows": 82,
+      "training_loop_seconds": 1.2609184999892022,
+      "setup_seconds": 0.0017189000209327787,
+      "post_training_evaluation_seconds": 0.0006376999954227358,
+      "train_one_seconds": 1.2632751000055578,
+      "torch_num_threads": 1,
+      "torch_num_interop_threads": 16,
+      "device": "cpu"
+    },
+    {
+      "mode": "baseline",
+      "fold": 2,
+      "epochs_executed": 223,
+      "best_epoch_zero_based": 162,
+      "train_rows": 277,
+      "validation_rows": 49,
+      "test_rows": 81,
+      "training_loop_seconds": 1.5298669999756385,
+      "setup_seconds": 0.0015845000161789358,
+      "post_training_evaluation_seconds": 0.00067710000439547,
+      "train_one_seconds": 1.5321285999962129,
+      "torch_num_threads": 1,
+      "torch_num_interop_threads": 16,
+      "device": "cpu"
+    },
+    {
+      "mode": "physics",
+      "fold": 2,
+      "epochs_executed": 223,
+      "best_epoch_zero_based": 162,
+      "train_rows": 277,
+      "validation_rows": 49,
+      "test_rows": 81,
+      "training_loop_seconds": 1.545553400006611,
+      "setup_seconds": 0.0016211000038310885,
+      "post_training_evaluation_seconds": 0.0006519999878946692,
+      "train_one_seconds": 1.5478264999983367,
+      "torch_num_threads": 1,
+      "torch_num_interop_threads": 16,
+      "device": "cpu"
+    },
+    {
+      "mode": "baseline",
+      "fold": 3,
+      "epochs_executed": 180,
+      "best_epoch_zero_based": 119,
+      "train_rows": 277,
+      "validation_rows": 49,
+      "test_rows": 81,
+      "training_loop_seconds": 1.2258231000159867,
+      "setup_seconds": 0.0016904999793041497,
+      "post_training_evaluation_seconds": 0.0006449999928008765,
+      "train_one_seconds": 1.2281585999880917,
+      "torch_num_threads": 1,
+      "torch_num_interop_threads": 16,
+      "device": "cpu"
+    },
+    {
+      "mode": "physics",
+      "fold": 3,
+      "epochs_executed": 180,
+      "best_epoch_zero_based": 119,
+      "train_rows": 277,
+      "validation_rows": 49,
+      "test_rows": 81,
+      "training_loop_seconds": 1.3415813999890815,
+      "setup_seconds": 0.0022597000061068684,
+      "post_training_evaluation_seconds": 0.0006725999992340803,
+      "train_one_seconds": 1.3445136999944225,
+      "torch_num_threads": 1,
+      "torch_num_interop_threads": 16,
+      "device": "cpu"
+    },
+    {
+      "mode": "baseline",
+      "fold": 4,
+      "epochs_executed": 169,
+      "best_epoch_zero_based": 108,
+      "train_rows": 277,
+      "validation_rows": 49,
+      "test_rows": 81,
+      "training_loop_seconds": 1.1818274999968708,
+      "setup_seconds": 0.0023013000027276576,
+      "post_training_evaluation_seconds": 0.0006821000133641064,
+      "train_one_seconds": 1.1848109000129625,
+      "torch_num_threads": 1,
+      "torch_num_interop_threads": 16,
+      "device": "cpu"
+    },
+    {
+      "mode": "physics",
+      "fold": 4,
+      "epochs_executed": 169,
+      "best_epoch_zero_based": 108,
+      "train_rows": 277,
+      "validation_rows": 49,
+      "test_rows": 81,
+      "training_loop_seconds": 1.1757780999760143,
+      "setup_seconds": 0.0016195000207517296,
+      "post_training_evaluation_seconds": 0.0006474000110756606,
+      "train_one_seconds": 1.1780450000078417,
+      "torch_num_threads": 1,
+      "torch_num_interop_threads": 16,
+      "device": "cpu"
+    }
+  ],
+  "parity_checks": [
+    {
+      "mode": "baseline",
+      "fold": 0,
+      "checks": {
+        "training_history.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            176,
+            5
+          ]
+        },
+        "test_predictions.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            82,
+            41
+          ]
+        },
+        "output_metrics.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            20,
+            6
+          ]
+        },
+        "summary.json": {
+          "object_exact": true
+        }
+      }
+    },
+    {
+      "mode": "baseline",
+      "fold": 1,
+      "checks": {
+        "training_history.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            183,
+            5
+          ]
+        },
+        "test_predictions.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            82,
+            41
+          ]
+        },
+        "output_metrics.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            20,
+            6
+          ]
+        },
+        "summary.json": {
+          "object_exact": true
+        }
+      }
+    },
+    {
+      "mode": "baseline",
+      "fold": 2,
+      "checks": {
+        "training_history.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            223,
+            5
+          ]
+        },
+        "test_predictions.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            81,
+            41
+          ]
+        },
+        "output_metrics.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            20,
+            6
+          ]
+        },
+        "summary.json": {
+          "object_exact": true
+        }
+      }
+    },
+    {
+      "mode": "baseline",
+      "fold": 3,
+      "checks": {
+        "training_history.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            180,
+            5
+          ]
+        },
+        "test_predictions.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            81,
+            41
+          ]
+        },
+        "output_metrics.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            20,
+            6
+          ]
+        },
+        "summary.json": {
+          "object_exact": true
+        }
+      }
+    },
+    {
+      "mode": "baseline",
+      "fold": 4,
+      "checks": {
+        "training_history.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            169,
+            5
+          ]
+        },
+        "test_predictions.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            81,
+            41
+          ]
+        },
+        "output_metrics.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            20,
+            6
+          ]
+        },
+        "summary.json": {
+          "object_exact": true
+        }
+      }
+    },
+    {
+      "mode": "physics",
+      "fold": 0,
+      "checks": {
+        "training_history.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            176,
+            5
+          ]
+        },
+        "test_predictions.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            82,
+            41
+          ]
+        },
+        "output_metrics.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            20,
+            6
+          ]
+        },
+        "summary.json": {
+          "object_exact": true
+        }
+      }
+    },
+    {
+      "mode": "physics",
+      "fold": 1,
+      "checks": {
+        "training_history.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            183,
+            5
+          ]
+        },
+        "test_predictions.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            82,
+            41
+          ]
+        },
+        "output_metrics.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            20,
+            6
+          ]
+        },
+        "summary.json": {
+          "object_exact": true
+        }
+      }
+    },
+    {
+      "mode": "physics",
+      "fold": 2,
+      "checks": {
+        "training_history.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            223,
+            5
+          ]
+        },
+        "test_predictions.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            81,
+            41
+          ]
+        },
+        "output_metrics.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            20,
+            6
+          ]
+        },
+        "summary.json": {
+          "object_exact": true
+        }
+      }
+    },
+    {
+      "mode": "physics",
+      "fold": 3,
+      "checks": {
+        "training_history.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            180,
+            5
+          ]
+        },
+        "test_predictions.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            81,
+            41
+          ]
+        },
+        "output_metrics.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            20,
+            6
+          ]
+        },
+        "summary.json": {
+          "object_exact": true
+        }
+      }
+    },
+    {
+      "mode": "physics",
+      "fold": 4,
+      "checks": {
+        "training_history.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            169,
+            5
+          ]
+        },
+        "test_predictions.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            81,
+            41
+          ]
+        },
+        "output_metrics.csv": {
+          "byte_identical": true,
+          "dataframe_exact": true,
+          "shape": [
+            20,
+            6
+          ]
+        },
+        "summary.json": {
+          "object_exact": true
+        }
+      }
+    }
+  ],
+  "environment": {
+    "python": "3.12.8 (tags/v3.12.8:2dc476b, Dec  3 2024, 19:30:04) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "cpu_count": 24,
+    "versions": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.1.1",
+      "matplotlib": "3.11.2",
+      "joblib": "1.6.0",
+      "torch": "2.15.0"
+    },
+    "torch_num_threads": 1,
+    "torch_num_interop_threads": 16,
+    "torch_config": "PyTorch built with:\n  - C++ Version: 202002\n  - MSVC 194234444\n  - Intel(R) oneAPI Math Kernel Library Version 2026.2-Product Build 20260915 for Intel(R) 64 architecture applications\n  - Intel(R) MKL-DNN v3.13.3 (Git Hash b38f97eb6f2173513112f15a0481750b8a66e901)\n  - OpenMP 2019\n  - LAPACK is enabled (usually provided by MKL)\n  - CPU capability usage: AVX2\n  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, COMMIT_SHA=d0f2af8b66b20da4baa50644c0cd3f887a2eae2e, CUDA_FLAGS= -DLIBCUDACXX_ENABLE_SIMPLIFIED_COMPLEX_OPERATIONS -Xcompiler /Zc:__cplusplus -Xcompiler /Zc:preprocessor -D_DISABLE_CONSTEXPR_MUTEX_CONSTRUCTOR -Xcompiler /w -w -Xcompiler /FS -Xfatbin -compress-all  -Xcompiler=/wd4819,/wd4503,/wd4190,/wd4244,/wd4251,/wd4275,/wd4522 -Wno-deprecated-gpu-targets --expt-extended-lambda -DCUB_WRAPPED_NAMESPACE=at_cuda_detail -DDISABLE_CUSPARSE_DEPRECATED -DCUDA_HAS_FP16=1 -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__, CXX_COMPILER=C:/actions-runner/_work/pytorch/pytorch/.ci/pytorch/windows/tmp_bin/sccache-cl.exe, CXX_FLAGS=/DWIN32 /D_WINDOWS /EHsc /Zc:__cplusplus /D_DISABLE_CONSTEXPR_MUTEX_CONSTRUCTOR /bigobj /FS /utf-8 -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DSYMBOLICATE_MOBILE_DEBUG_HANDLE /wd4624 /wd4068 /wd4067 /wd4267 /wd4661 /wd4717 /wd4244 /wd4804 /wd4273, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, TORCH_VERSION=2.15.0, USE_CUDA=0, USE_CUDNN=OFF, USE_CUSPARSELT=OFF, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_GLOO=ON, USE_HIPSPARSELT=OFF, USE_MKL=ON, USE_MKLDNN=ON, USE_MPI=OFF, USE_NCCL=OFF, USE_NNPACK=OFF, USE_OPENMP=ON, USE_ROCM=OFF, USE_ROCM_KERNEL_ASSERT=OFF, USE_XCCL=OFF, USE_XPU=OFF, \n",
+    "environment": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONIOENCODING": "utf-8"
+    },
+    "arguments": {
+      "source": "<project>\\work\\results\\_runtime\\data",
+      "outdir": "<project>\\work\\results\\reviewer_revision\\v9\\model3_timing\\replication_outputs",
+      "mode": "both",
+      "constraint_map": null,
+      "inspect_only": false,
+      "folds": 5,
+      "fold_index": 0,
+      "all_folds": true,
+      "validation_fraction": 0.15,
+      "hidden": 64,
+      "depth": 2,
+      "epochs": 300,
+      "batch_size": 64,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "gradient_clip": 5.0,
+      "patience": 60,
+      "min_delta": 1e-06,
+      "lambda_physics": 0.1,
+      "warmup_epochs": 40,
+      "ramp_epochs": 80,
+      "balance_weight": 0.0,
+      "seed": 7,
+      "device": "cpu"
+    }
+  },
+  "hardware": {
+    "Name": "12th Gen Intel(R) Core(TM) i9-12900KF",
+    "NumberOfCores": 16,
+    "NumberOfLogicalProcessors": 24,
+    "MaxClockSpeed": 3187
+  },
+  "limitations": [
+    "One timing replicate per fold/mode; no timing confidence intervals or formal speed comparison.",
+    "Both modes compute the diagnostic physics loss in the original implementation, including baseline.",
+    "The first fit includes cold initialization costs in setup; these are outside training-loop timings.",
+    "No GPU or external full-order simulator was timed in this experiment."
+  ],
+  "warning_lines": []
+}

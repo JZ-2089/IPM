@@ -45,7 +45,7 @@ def ensure_data():
 def expand_records():
     manifest = ROOT / 'records/compressed_members.json'
     if not manifest.exists():
-        raise SystemExit('Download and extract the complete v8-data-code release asset first.')
+        raise SystemExit('Download and extract the complete v10-data-code release asset first.')
     rows = json.loads(manifest.read_text(encoding='utf-8'))
     for row in rows:
         source = ROOT / row['path']
